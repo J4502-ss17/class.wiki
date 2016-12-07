@@ -4,7 +4,7 @@ This assignment will show us that you can use Google tools to make a map and emb
 
 ### Due date
 
-This is due by 5 p.m. on Friday, Dec. 2, 2016
+This is due by 5 p.m. on Friday, April 28 
 
 ### Points possible
 
@@ -33,7 +33,7 @@ Total: 10 points
 
 ###Turning it in
 
-Send your link from Github Pages to Elizabeth and Rob via DM on Slack.
+Send your link from Github Pages to Rob via DM on Slack.
 
 **Note: Assignments not turned in by deadline will drop a letter grade for each day late.**
 
