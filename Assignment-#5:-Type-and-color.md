@@ -4,14 +4,14 @@ This assignment will teach you how to add Google fonts to your website and estab
 
 ### Due date
 
-This is due by 5 p.m. on Friday, Sept. 23, 2016.
+This is due by 5 p.m. on Friday, Feb. 10, 2017
 
 ### Points possible
 
 40
 
 ### Steps to take
-You'll build off the work you did in Assignment 2 for the styled site.
+You'll build off the work you did in Assignment 3 for the styled site.
 
 Style your content in your external CSS stylesheet.
 
@@ -36,7 +36,7 @@ Total: 40 points
 
 **Note: Assignments not turned in by their due date drop a letter grade for each day late.**
 
-Send your link from Github Pages to Elizabeth and Rob via DM on Slack.
+Send your link from Github Pages to Rob via DM on Slack.
 
 If you have any questions at all, feel free to ask. :+1:
 
