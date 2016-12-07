@@ -4,7 +4,7 @@ This assignment will show us that you can use Javascript (either vanilla JS or j
 
 ### Due date
 
-This is due by 5 p.m. on Friday, Nov. 11, 2016
+This is due by 5 p.m. on Friday, April 14
 
 ### Points possible
 
@@ -36,7 +36,7 @@ Total: 20 points
 
 ###Turning it in
 
-Send your link from Github Pages to Elizabeth and Rob via DM on Slack.
+Send your link from Github Pages to Rob via DM on Slack.
 
 **Note: Assignments not turned in by deadline will drop a letter grade for each day late.**
 
