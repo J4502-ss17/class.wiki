@@ -4,7 +4,7 @@ This assignment will teach you how to implement Flexbox to make your site respon
 
 ### Due date
 
-This is due by 5 p.m. on Friday, Oct. 28, 2016.
+This is due by 5 p.m. on Friday, March 3.
 
 ### Points possible
 
@@ -30,7 +30,7 @@ Total: 50 points
 
 **Note: Assignments not turned in by their due date drop a letter grade for each day late.**
 
-Send your link from Github Pages to Elizabeth and Rob via DM on Slack.
+Send your link from Github Pages to Rob via DM on Slack.
 
 If you have any questions at all, feel free to ask. :+1:
 
