@@ -2,11 +2,11 @@
 
 This assignment will move you closer to your first draft of your site, as you'll use your creative brief as direction to create a comprehensive set of storyboards and designed mockups for your site. **These should cover both mobile (phone) and desktop designs.**
 
-Note that you have two grades for this assignment: one (50 points) for turning it in; one (25 points) for meeting with Rob and Elizabeth to go over your storyboards (week of Oct. 10).
+Note that you have two grades for this assignment: one (50 points) for turning it in; one (25 points) for meeting with Rob to go over your storyboards (week of Feb. 27).
 
 ### Due date
 
-This assignment is due by 11:59 p.m. on Sunday, Oct. 9, 2016.
+This assignment is due by 11:59 p.m. on Sunday, February 26, 2017.
 
 ### Points possible
 
@@ -38,7 +38,7 @@ On letter-sized paper, print out/scan/generate:
 
 * Must be named in this format: "group-name-A8.pdf", where group-name is your group's name.
 
-* Upload the PDF to Slack and @ Elizabeth and Rob. We will :+1: you to tell you we got it.
+* Upload the PDF to Slack and @ and Rob. I will :+1: you to tell you I got it.
 
 * If you're not comfortable with sketching on paper, you can use a sketching app like [Draw.io](https://www.draw.io).
 
@@ -53,7 +53,7 @@ On letter-sized paper, print out/scan/generate:
 
 * 15 POINTS: Did you follow your creative brief, or provide explanation for why you didn't? Did you explain your design decisions?
 
-* 25 POINTS: Did you meet with Elizabeth and Rob to go over your storyboard and mockups?
+* 25 POINTS: Did you meet with Rob to go over your storyboard and mockups?
 
 Total: 75 points
 
