@@ -1,6 +1,6 @@
 ## Overview
 
-This assignment will teach you how to clone items from a repository, use a text editor, make changes in the editor, save them, commit changes to your repository, sync it, then publish it online. At the end of the assignment, you'll have a page hosted on Github Pages. 
+This assignment will teach you how to clone items from a repository, use a text editor, make changes in the editor, save them, commit changes to your repository, sync it, then publish it online. At the end of the assignment, you'll have a page hosted on Github Pages.
 
 This is the page you'll continue to build on throughout the semester. You will start with the required content below, but you may add or change what you have on this site as the semester. This could become the beginning of a portfolio site or it could be a site with almost all lorem ipsum text. The idea is to give you a platform for applying the skills taught in class on your own. How useful you make the site for yourself going forward is up to you.
 
@@ -19,7 +19,7 @@ This is due by 5 p.m. on Friday Sept. 9, 2016.
 * a title for your page (must not be an untitled document) 
 * must include navigation in an unordered list (this could be something like links to the blog, your assignments, journalism sites, etc.) 
 * links to two other pages — one within your site and one outside your site (the other page within your site can be blank)
-* must be in XHTML Transitional (hint, use the template provided) 
+* must be in XHTML Transitional (hint, use the template provided)
 * your code must validate
 
 ### Grading:
@@ -33,8 +33,8 @@ Total: 25 points
 
 Send your link from Github Pages to Elizabeth and Rob via DM on Slack.
 
-If you have any questions at all, feel free to ask. :+1: 
+If you have any questions at all, feel free to ask. :+1:
 
-### tl;dr: 
+### tl;dr:
 
-Build a website, post a picture of yourself on it, push it to GH-Pages, send us a link. Worth 25 points, 2.5 percent of your semester grade. 
+Build a website, post a picture of yourself on it, push it to GH-Pages, send us a link. Worth 25 points, 2.5 percent of your semester grade.

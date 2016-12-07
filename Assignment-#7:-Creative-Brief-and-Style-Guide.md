@@ -5,7 +5,7 @@ This assignment will lay the foundation for your team's final project. While sma
 ### Due date
 This assignment is due by 5 p.m. on Monday, Oct. 3, 2016.
 
-### Points possible 
+### Points possible
 
 50
 
@@ -14,7 +14,7 @@ This assignment is due by 5 p.m. on Monday, Oct. 3, 2016.
 - Must be in .PDF format
 - Must be named in this format: "group-name-A7.pdf", where group-name is your group's name.
 - Upload that .PDF to your team's Slack Channel
-- @ Elizabeth and Rob to let us see it 
+- @ Elizabeth and Rob to let us see it
 - We will :+1: it to let you know we've seen it
 
 Feel free to **customize** this to your project needs. We are grading you on the extent that your team has thought through design decisions and has a plan to implement. We are _not_ grading you on using a cookie cutter template.
@@ -26,12 +26,12 @@ This should **not** include mockups or layout sketches (that's a separate assign
 A substantial **creative brief** covers things like:
 
 - target audience
-- tone 
-- competitor analysis 
+- tone
+- competitor analysis
 - design direction
 - design personas
 
-A great **style guide** covers design specifics: 
+A great **style guide** covers design specifics:
 
 - typography
 - color palette
@@ -40,7 +40,7 @@ A great **style guide** covers design specifics:
 - logo (probably not needed in this project)
 
 
-We've added an [ongoing list](https://github.com/J4502-fs16/class/wiki/Class-Resources-List) of resources/examples.
+We've added an [ongoing list](https://github.com/J4502-ss17/class/wiki/Class-Resources-List) of resources/examples.
 
 ***
 
@@ -119,11 +119,11 @@ Danielle recently just quit her job as a Sales Rep. She lives in Norfolk, VA wit
 #### 3. Christina Martinez, 39, Female
 
 Christina lives in Houston, Texas with her husband and three boys. She's a stay-at-home mom who has been a runner since she joined cross-country in junior high. She's always worked out in old T-shirts and her trusted brand, Asics. Her husband got her a lululemon gift card for her birthday and she's not sure how to spend it…yet. She has an Galaxy Note 5 and shares an Acer computer with her husband.
- 
+
 #### 4. Samantha Simmons, 29, Female
 
 Sam lives in Boston with her long-term girlfriend. She remains cool under pressure—she's worked as an EMT for the past 3 years. She just got into running (via Couch to 5K) and wants to treat herself for completing her first 5K. She uses a Nexus 6 and wears a Fitbit.
 
-### tl;dr: 
+### tl;dr:
 
-Write a creative brief and style guide for your project. This will serve as a guide for your project all semester long, so take it seriously. Worth 50 points, 5 percent of your semester grade. 
+Write a creative brief and style guide for your project. This will serve as a guide for your project all semester long, so take it seriously. Worth 50 points, 5 percent of your semester grade.

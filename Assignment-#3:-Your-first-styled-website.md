@@ -1,12 +1,12 @@
 ## Overview
 
-This assignment will teach you how to add CSS (the stylesheet language) to your original website. By the end of this assignment, you'll have a styled version of your index.html file. 
+This assignment will teach you how to add CSS (the stylesheet language) to your original website. By the end of this assignment, you'll have a styled version of your index.html file.
 
 Your site at this stage should be designed for mobile only. In Assignment 10, we'll use Flexbox to expand it to larger screen sizes.
 
 ### Due date
 
-This is due by 5 p.m. on Friday, Sept. 16, 2016 
+This is due by 5 p.m. on Friday, Sept. 16, 2016
 
 ### Points possible
 
@@ -54,16 +54,16 @@ CSS (25 points) This includes:
 
 Code validates — XHTML and CSS (5 points)
 
-Total: 35 points 
+Total: 35 points
 
 ###Turning it in
 
-Send your link from Github Pages to Elizabeth and Rob via DM on Slack. 
+Send your link from Github Pages to Elizabeth and Rob via DM on Slack.
 
 **Note: Assignments not turned in by deadline will drop a letter grade for each day late.**
 
-If you have any questions at all, feel free to ask. :+1: 
+If you have any questions at all, feel free to ask. :+1:
 
-### tl;dr: 
+### tl;dr:
 
-Add styles to your website (see checklist above), validate it, push it to GH-Pages, send us a link. Worth 35 points, 3.5 percent of your semester grade. 
+Add styles to your website (see checklist above), validate it, push it to GH-Pages, send us a link. Worth 35 points, 3.5 percent of your semester grade.

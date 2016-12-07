@@ -6,13 +6,13 @@ Throughout the semester, you'll be developing these skills. Applying this mental
 
 ### Due date
 
-This is due by 5 p.m. Friday, Sept. 30 
+This is due by 5 p.m. Friday, Sept. 30
 
-### Points possible 
+### Points possible
 
 100
 
-### Steps to take: 
+### Steps to take:
 
 [Watch this video](https://www.youtube.com/watch?v=QckIzHC99Xc).
 
@@ -26,17 +26,17 @@ Recruit three participants. They can be students/friends, but not people from th
 
 I suggest you make an audio recording of the tests. It allows you to focus on observing the process and keeping the test moving, without being concerned that you'll miss something. But if you have faith in your note-taking skills and multitasking and want to wing it, that's fine.
 
-First, get the participants talking. It may help to follow [Krug's script found here (PDF download)](http://www.sensible.com/Downloads/test-script.pdf) 
+First, get the participants talking. It may help to follow [Krug's script found here (PDF download)](http://www.sensible.com/Downloads/test-script.pdf)
 
 Find out participants' age and job. Have them describe to you their Internet usage — what they mostly do online, and how many hours per day or week they typically spend. Make sure they understand there aren't right or wrong answers, and that they're doing you (and the site) a favor. Then show them the home page and ask them to tell you what they think the purpose of the site is, what they'd likely click on and why, if anything confuses them, etc. They're not clicking at this point, just looking around and thinking out loud. Use your interview skills to stay neutral, not guiding their answers or experience.
 
 Then, give them the three tasks to do. Hand them the scenario you typed up. Each task should take at least a few steps (not just a one-click answer). Record where they seem to get confused, how long the task takes them, what observations they have along the way. Avoid having them use the search option.
 
 After they're done with the tasks, go through your notes and see if anything needs followup.
- 
-### Turn this in: 
 
-**Note:** [The completed version of this file is what you'll turn in.](https://missouri.box.com/s/4tt4xqqho1q7hnru9zvomxcncvwktori) As you go through the steps below, you'll see that there's a spot for almost everything in that file. So fill that out and you're ok. 
+### Turn this in:
+
+**Note:** [The completed version of this file is what you'll turn in.](https://missouri.box.com/s/4tt4xqqho1q7hnru9zvomxcncvwktori) As you go through the steps below, you'll see that there's a spot for almost everything in that file. So fill that out and you're ok.
 
 1. A short description of the site (including a url, of course). Tell me why you chose it and how you guess most people use it. **5 POINTS**
 
@@ -54,12 +54,12 @@ This includes:
 
 5. A report, in the form of a letter to be given to the organization, written conversationally and in a way that will not provoke defensiveness. Make it clear you didn't choose their site because it had problems, but because ___________ (whatever made you choose it). Summarize what you asked users to do and what you found. Use screenshots to illustrate your points. **20 POINTS**
 
-To turn this in: Combine your usability report summary form with your letter into a single file (PDF, Word, whatever). **Make sure you put your name in the filename.** Send it to Elizabeth and Rob via DM on Slack. 
+To turn this in: Combine your usability report summary form with your letter into a single file (PDF, Word, whatever). **Make sure you put your name in the filename.** Send it to Elizabeth and Rob via DM on Slack.
 
 Total: 100 points
 
 **Note: Assignments not turned in by deadline will drop a letter grade for each day late.**
 
-### tl;dr: 
+### tl;dr:
 
-Pick a local site, write some tests, test with three users, fill out the usability test form, turn it in. Worth 100 points, 10 percent of your semester grade. 
+Pick a local site, write some tests, test with three users, fill out the usability test form, turn it in. Worth 100 points, 10 percent of your semester grade.

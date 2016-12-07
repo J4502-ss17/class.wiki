@@ -25,13 +25,13 @@ Here you'll find a list of class resources that will help you through various as
 - [Researching Design Systems](http://danielmall.com/articles/researching-design-systems/)
 - [On Writing Less Damn Code](http://www.heydonworks.com/article/on-writing-less-damn-code)
 
-##Git and Github References 
+##Git and Github References
 - [Git Tutorials](https://www.atlassian.com/git/tutorials/)
 - [Hosting a Website with Github Pages (Treehouse link)](https://teamtreehouse.com/library/hosting-a-website-with-github-pages)
 - [A Guide to Using Github Pages](http://www.thinkful.com/learn/a-guide-to-using-github-pages/start/)
 - [Github Pages (Official Guide)](https://pages.github.com)
 
-## HTML References 
+## HTML References
 - [HTML Tutorial](http://www.w3schools.com/html/default.asp)
 - [HTML tag definitions](http://www.w3schools.com/tags/default.asp)
 - [HTML Validator](https://validator.w3.org)
@@ -42,7 +42,7 @@ Here you'll find a list of class resources that will help you through various as
 - [HTML5 Please](http://html5please.com)
 - [Dive Into HTML5](http://diveintohtml5.info)
 
-## CSS References 
+## CSS References
 - [Learn Layout](http://learnlayout.com)
 - [CSS Font Sizing](http://bitsofco.de/css-font-sizing/)
 - [CSS Validator](https://jigsaw.w3.org/css-validator/)
@@ -58,7 +58,7 @@ Here you'll find a list of class resources that will help you through various as
 ## Image References
 - [Responsive Image Breakpoints Generator](http://www.responsivebreakpoints.com)
 
-## Flexbox 
+## Flexbox
 - [Learn Layout: Flexbox](http://learnlayout.com/flexbox.html)
 - [Flexbox Froggy](http://flexboxfroggy.com)
 - [A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
@@ -66,7 +66,7 @@ Here you'll find a list of class resources that will help you through various as
 - [Dive Into Flexbox](https://bocoup.com/weblog/dive-into-flexbox)
 - [CSS Writing Mode (Vertical type) explainer](https://ishadeed.com/article/css-writing-mode/)
 
-## Typography 
+## Typography
 - [Web Design Is 95% Typography](https://ia.net/know-how/the-web-is-all-about-typography-period)
 - [Butterick's Practical Typography](http://practicaltypography.com)
 - [Thinking With Type](http://www.thinkingwithtype.com)
@@ -83,32 +83,32 @@ Here you'll find a list of class resources that will help you through various as
 ## Matters of Size
 - [The Website Obesity Crisis](http://idlewords.com/talks/website_obesity.htm)
 
-## Content Blocking 
+## Content Blocking
 - [Content Blocking Primer](http://meyerweb.com/eric/thoughts/2015/09/19/content-blocking-primer/)
 - [Tab Closed, Didn't Read](http://tabcloseddidntread.com)
 - [Helping Users Easily Access Content on Mobile](https://webmasters.googleblog.com/2016/08/helping-users-easily-access-content-on.html)
 
-## Bad Computing 
+## Bad Computing
 - [Programming Sucks](http://www.stilldrinking.org/programming-sucks)
 - [Everything Is Broken](https://medium.com/message/everything-is-broken-81e5f33a24e1#.kh2kdh9a9)
 - [The Internet with a Human Face](http://idlewords.com/talks/internet_with_a_human_face.htm)
 
-## Design Inspiration 
+## Design Inspiration
 - [A Single Div](http://a.singlediv.com)
 - [The Serengeti Lion](http://ngm.nationalgeographic.com/serengeti-lion/index.html)
 - [Borderland](http://apps.npr.org/borderland/)
 - [Dogs of NYC](http://project.wnyc.org/dogs-of-nyc/)
 
-## Google Maps API and tutorial information 
+## Google Maps API and tutorial information
 
 * [Using Google Fusion tables to build maps](https://newslab.withgoogle.com/lesson/5227871371001856)
 * [Google Maps documentation guide](https://developers.google.com/maps/documentation/embed/guide#overview)
-* [Google News Lab reporting tools](https://newslab.withgoogle.com/process/report) 
+* [Google News Lab reporting tools](https://newslab.withgoogle.com/process/report)
 * [Google Street View resources](https://www.google.com/maps/streetview/)
 * [Streetview Embed](http://streetview-embed.appspot.com)
 * [Streetview Embed on Github](https://github.com/Filutkie/streetview-embed)
 
-## Mapping and Visualization 
+## Mapping and Visualization
 * [Always Make A Map (But Don't Always Publish It)](https://docs.google.com/presentation/d/1aVccIDZz2prNA1stj4aGZPyC37k8rtjQgoXMGX7LyY8/edit#slide=id.g14d5aa5a22_0_106)
 
 ## The Creative Process
@@ -128,7 +128,7 @@ Here you'll find a list of class resources that will help you through various as
 - [UI Names](http://uinames.com/)
 - [UI Faces](http://uifaces.com/)
 
-## Storyboard Resources 
+## Storyboard Resources
 - [Interface Sketch Templates](http://www.interfacesketch.com)
 - [Draw.io sketching website](https://www.draw.io)
 
