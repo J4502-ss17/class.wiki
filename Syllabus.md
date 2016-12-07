@@ -2,29 +2,19 @@
 
 #### Meeting Times
 
-Section 1: 9:30 - 10:45 a.m. Tuesday/Thursday, 45 Walter Williams
+Section 1: 2:30-3:45 p.m. Monday/Wednesday, 214 Lee Hills Hall
 
-Section 2: 3:30 - 4:45 Monday/Wednesday, 45 Walter Williams
+#### Instructor
 
-#### Instructors
-
-**Section 1: Rob Weir**
+**Rob Weir**
 
 Office: 207 Lee Hills Hall
 
-Office phone: 573-882-5057; cellphone: 573-268-5759
+Office phone: 573-882-5057
 
 Office hours: 11-noon Thursdays and by appointment. Slack and email are also good ways to get me.
 
 Email: weirr@missouri.edu
-
-**Section 2: Elizabeth Stephens**
-
-Office: 316B Lee Hills Hall
-
-Office phone: 573-882-9951; cellphone: 434-249-3160
-
-Email: stephensec@missouri.edu
 
 ### Feedback
 
@@ -32,43 +22,43 @@ Class participation is **required** in this course. You are expected to give **c
 
 ### Communication
 
-We'll be using Slack to facilitate communication about the class, but important announcements will also be posted via email as well as on our [class Slack channel](https://j4502-fs16.slack.com). We'll use Canvas for grading, as neither this site nor Slack are FERPA-compliant. Any communication about absences, grades, etc. should be done with the course instructors via email.
+We'll be using Slack to facilitate communication about the class, but important announcements will also be posted via email as well as on our [class Slack channel](https://j4502-fs16.slack.com). We'll use Canvas for grading, as neither this site nor Slack are FERPA-compliant. Any communication about absences, grades, etc. should be done with the course instructor via email.
 
 ### Course schedule
 
 |Week|Class Dates|Topic|Due|
 |---|---|---|---|
-|1|Aug. 22/23|Lecture: Intro to course, review syllabus and go over course expectations.||
-|1|Aug. 24/25|Introduction to HTML|[Join Slack and Github](https://github.com/j4502-fs16/class/wiki/Assignment-%231:-Join-Slack-and-Github)|
-|2|Aug. 29/30|Introduce Github and Atom||
-|2|Aug. 31/Sept. 1|Introduce semester project options + expectations.||
-|3|Sept. 6/7/8|Build your first web page!|[First site](https://github.com/j4502-fs16/class/wiki/Assignment-%232:-Build-Your-First-Website); [Meet with group](https://github.com/j4502-fs16/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|
-|4|Sept. 12/13|CSS||
-|4|Sept. 14/15|Build your first styled web page!|[Styled site](https://github.com/j4502-fs16/class/wiki/Assignment-%233:-Your-first-styled-website)|
-|5|Sept. 19/20|Color, contrast, balance||
-|5|Sept. 21/22|Typography|[Type and color assignment](https://github.com/j4502-fs16/class/wiki/Assignment-%235:-Type-and-color)|
-|6|Sept. 26/27|Usability||
-|6|Sept. 28/29|Usability|[Usability study](https://github.com/j4502-fs16/class/wiki/Assignment-%236:-Usability-Study)|
-|7|Oct. 3/4|HTML5|[Creative Brief](https://github.com/j4502-fs16/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|
-|7|Oct. 5/6|Workday for storyboards/mockups|[Storyboards and mockups](https://github.com/j4502-fs16/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|
-|8|Oct. 10/11|Browser testing||
-|8|Oct. 12/13|Workday for first drafts||
-|9|Oct. 17/18|Present first drafts|[First drafts](https://github.com/j4502-fs16/class/wiki/Assignment-%239:-First-Drafts)|
-|9|Oct. 19/20|Intro to Flexbox||
-|10|Oct. 24/25|Advanced Flexbox||
-|10|Oct. 26/27|CSS3 animations|[Flexbox assignment](https://github.com/j4502-fs16/class/wiki/Assignment-%2310:-Flexbox)|
-|11|Oct. 31/Nov. 1|Responsive design/media queries||
-|11|Nov. 2/3|Responsive design/media queries|[Responsive design assignment](https://github.com/j4502-fs16/class/wiki/Assignment-%2311:-Responsive-Design)|
-|12|Nov. 7/8|Javascript||
-|12|Nov. 9/10|jQuery|[Javascript and jQuery assignment](https://github.com/j4502-fs16/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|
-|13|Nov. 14/15|Work day for second drafts|
-|13|Nov. 16/17|Present second drafts.|[Second drafts](https://github.com/j4502-fs16/class/wiki/Assignment-%2313:-Second-Drafts)|
-|N/A|Nov. 21-25|Thanksgiving break. Throw a party. :poultry_leg:||
-|14|Nov. 28/29|Panel of journalists/alums||[Second draft critiques](https://github.com/j4502-fs16/class/wiki/Assignment-%2314:-Second-Draft-Critique)|
-|14|Nov. 30/Dec. 1|Data, mapping, new tools from Google news|[Data, mapping assignment](https://github.com/j4502-fs16/class/wiki/Assignment-%2315:-Data-and-Mapping)|
-|15|Dec. 5/6|Final questions and wrapups||
-|15|Dec. 7/8|Final questions and wrapups||
-|Finals|10 a.m.-noon Monday, December 12|Final presentations! :heart_eyes_cat: **Attendance at the final is mandatory.**|[Final assignment](https://github.com/j4502-fs16/class/wiki/Final-Project)|
+|1|Jan. 18|Intro to course, review syllabus and go over course expectations.|[Join Slack and Github](https://github.com/j4502-fs16/class/wiki/Assignment-%231:-Join-Slack-and-Github)|
+|2|Jan. 23|Introduction to HTML; Introduce Github and Atom||
+|2|Jan. 25|Build your first web page!|[First site](https://github.com/j4502-fs16/class/wiki/Assignment-%232:-Build-Your-First-Website)|
+|3|Jan. 30|Introduce semester project options; CSS||
+|3|Feb. 1|Build your first styled web page!|[Meet with group](https://github.com/j4502-fs16/class/wiki/Assignment-%234:-Meet-with-group,-create-channel); [Styled site](https://github.com/j4502-fs16/class/wiki/Assignment-%233:-Your-first-styled-website)|
+|4|Feb. 6|Color, contrast, balance||
+|4|Feb. 8|Typography|[Type and color assignment](https://github.com/j4502-fs16/class/wiki/Assignment-%235:-Type-and-color)|
+|5|Feb. 13|Usability and accessibility||
+|5|Feb. 15|Usability and accessibility|[Usability study](https://github.com/j4502-fs16/class/wiki/Assignment-%236:-Usability-Study)|
+|6|Feb. 20|HTML5|[Creative Brief](https://github.com/j4502-fs16/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|
+|6|Feb. 22|Workday for storyboards and mockups|[Storyboards and mockups](https://github.com/j4502-fs16/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|
+|7|Feb. 27|Intro to Flexbox||
+|7|March 1|Advanced Flexbox|[Flexbox assignment](https://github.com/j4502-fs16/class/wiki/Assignment-%2310:-Flexbox)|
+|8|March 6|Workday for first drafts||
+|8|March 8|Present first drafts|[First drafts](https://github.com/j4502-fs16/class/wiki/Assignment-%239:-First-Drafts)|
+|9|March 13|Responsive design/media queries||
+|9|March 15|Responsive design/media queries|[Responsive design assignment](https://github.com/j4502-fs16/class/wiki/Assignment-%2311:-Responsive-Design)|
+|10|March 20|CSS3 animations||
+|10|March 22|||
+|N/A|March 25-April 2|Spring Break. Throw a party. :surfer:||
+|11|April 3|||
+|11|April 5|||
+|12|April 10|Javascript||
+|12|April 12|jQuery|[Javascript and jQuery assignment](https://github.com/j4502-fs16/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|
+|13|April 17|Work day for second drafts|
+|13|April 19|Present second drafts.|[Second drafts](https://github.com/j4502-fs16/class/wiki/Assignment-%2313:-Second-Drafts)|
+|14|April 24|Panel of journalists/alums||[Second draft critiques](https://github.com/j4502-fs16/class/wiki/Assignment-%2314:-Second-Draft-Critique)|
+|14|April 26|Data, mapping, new tools from Google news|[Data, mapping assignment](https://github.com/j4502-fs16/class/wiki/Assignment-%2315:-Data-and-Mapping)|
+|15|May 1|Final questions and wrapups||
+|15|May 3|Final questions and wrapups||
+|Final|TBA|Final presentations! :heart_eyes_cat: **Attendance at the final is mandatory.**|[Final assignment](https://github.com/j4502-fs16/class/wiki/Final-Project)|
 
 ### Milestones and due dates
 
@@ -185,7 +175,7 @@ The School of Journalism is committed to the highest standards of academic and p
 
 University of Missouri System Executive Order No. 38 lays out principles regarding the sanctity of classroom discussions at the university. The policy is described fully in Section 200.015 of the Collected Rules and Regulations. In this class, students may make audio or video recordings of course activity unless specifically prohibited by the faculty member. However, the redistribution of audio or video recordings of statements or comments from the course to individuals who are not students in the course is prohibited without the express permission of the faculty member and of any students who are recorded. Students found to have violated this policy are subject to discipline in accordance with provisions of section 200.020 of the Collected Rules and Regulations of the University of Missouri pertaining to student conduct matters.
 
-#### Office for Civil Rights & Title IX Information: 
+#### Office for Civil Rights & Title IX Information:
 
 University of Missouri policies prohibit discrimination on the basis of race, color, national origin, ancestry, religion, sex, gender, gender identity, gender expression, sexual orientation, pregnancy, age, genetic information, disability and protected veteran status. Discrimination includes any form of unequal treatment such as denial of opportunities, harassment, and violence.  Sex-based violence includes rape, sexual assault, unwanted touching, stalking, dating/interpersonal violence, and sexual exploitation.
 
