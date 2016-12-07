@@ -3,7 +3,7 @@
 This will be a live version of your site, with pages built and styles applied. It will also be the first time we get to see your sites live, and hear in class your explanations for what you've built.
 
 ### Due date
-This assignment is due by Elizabeth's class time, 3:30 p.m. on Oct. 17, 2016.
+This assignment is due by class time, 2:30 p.m. on March 8, 2017.
 
 ### Points possible
 
@@ -39,7 +39,7 @@ You'll need to build a home page, an index page that includes links to all the c
 
 Push your pages to Github Pages. Whatever you push, you should be ready to present in class. You'll present your designs in whatever section you happen to be in.
 
-**Update to clarify:** You'll need to turn in your one-page statement by Elizabeth's class time (3:30 p.m. Monday) to us on Slack. Just upload it to your channel and @ Elizabeth and Rob to let us know you got it. Please include your site link in the statement.
+**Update to clarify:** You'll need to turn in your one-page statement by class time (2:30 p.m.) to us on Slack. Just upload it to your channel and @ Rob to let me know you got it. Please include your site link in the statement.
 
 ### Journalism, organization and design:
 
@@ -77,4 +77,4 @@ Total: 75 points possible
 
 ### tl;dr:
 
-Build a draft of your website, and push it to GH-Pages. Be ready to present it in class. If you have any questions, see Elizabeth or Rob. Worth 75 points, 7.5 percent of your semester grade.
+Build a draft of your website, and push it to GH-Pages. Be ready to present it in class. If you have any questions, see Rob. Worth 75 points, 7.5 percent of your semester grade.
