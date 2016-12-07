@@ -3,7 +3,7 @@
 The second draft of your site should incorporate feedback that you got on your first draft and **build out the desktop version**. It would be highly unusual to present a second draft that's unchanged from the first draft. These sites should also be using media queries or some similar technique to switch the display when it goes from mobile to desktop view.  
 
 ### Due date
-This assignment is due by Elizabeth's class time, 3:30 p.m., on Wednesday, Nov. 16.
+This assignment is due by Elizabeth's class time, 2:30 p.m., on Wednesday, April 19
 
 ### Points possible
 
@@ -47,7 +47,7 @@ Push your pages to Github Pages. Whatever you push, you should be ready to prese
 
 * All positioning and styling are to be done in one external css file, not in the html. Tables should be used only if you have an actual table, not for layout. Make sure every page has a title.
 
-* Include a one-page statement about the decisions you made. If you decide to ignore some portion of your feedback from A8, defend that decision in your statement. Explain what story you're trying to tell, and how you're telling it through the design and organization of your site. Be sure to include content-based reasons for your design decisions. **Submit the one-page statement via slack by 3:30 p.m. Nov. 16.**
+* Include a one-page statement about the decisions you made. If you decide to ignore some portion of your feedback from A8, defend that decision in your statement. Explain what story you're trying to tell, and how you're telling it through the design and organization of your site. Be sure to include content-based reasons for your design decisions. **Submit the one-page statement via Slack by 2:30 p.m. April 19.**
 
 * Test your site on multiple phones, big and small, iPhones and non-iPhones, as well as on the desktop. At a minimum, test with Chrome on a Mac and IE on a PC. In your one-page statement, mention what you learned from that, and what changes you made based on it, if any.
 
