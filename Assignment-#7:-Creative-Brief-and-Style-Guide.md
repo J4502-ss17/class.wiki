@@ -3,7 +3,7 @@
 This assignment will lay the foundation for your team's final project. While small tweaks are okay, it's important to use your creative brief as a reference point. Why? This helps your team avoid scope creep, feature bloat and panic at the end of the semester.
 
 ### Due date
-This assignment is due by 5 p.m. on Monday, Oct. 3, 2016.
+This assignment is due by 5 p.m. on Monday, Feb. 20.
 
 ### Points possible
 
@@ -14,8 +14,8 @@ This assignment is due by 5 p.m. on Monday, Oct. 3, 2016.
 - Must be in .PDF format
 - Must be named in this format: "group-name-A7.pdf", where group-name is your group's name.
 - Upload that .PDF to your team's Slack Channel
-- @ Elizabeth and Rob to let us see it
-- We will :+1: it to let you know we've seen it
+- @ Rob to let me see it
+- I will :+1: it to let you know I've seen it
 
 Feel free to **customize** this to your project needs. We are grading you on the extent that your team has thought through design decisions and has a plan to implement. We are _not_ grading you on using a cookie cutter template.
 
