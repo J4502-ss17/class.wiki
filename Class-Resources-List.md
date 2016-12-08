@@ -1,4 +1,4 @@
-Here you'll find a list of class resources that will help you through various assignments. Check back as this page will be frequently updated. 
+Here you'll find a list of class resources that will help you through various assignments. Check back as this page will be frequently updated.
 
 ## Web Philosophy
 
@@ -18,6 +18,7 @@ Here you'll find a list of class resources that will help you through various as
 
 - [Style Versus Design](https://web.archive.org/web/20110330203746/http://www.adobe.com/designcenter/dialogbox/stylevsdesign/)
 - [Object-Oriented UX](http://alistapart.com/article/object-oriented-ux)
+- [What the Heck Is Inclusive Design?]https://24ways.org/2016/what-the-heck-is-inclusive-design/
 - [Content As Medium](http://mattgemmell.com/content-as-medium/)
 - [Web Design: The First 100 Years](http://idlewords.com/talks/web_design_first_100_years.htm)
 - [Discourse in Web Design](http://jasonsantamaria.com/articles/discourse-in-web-design)
