@@ -17,6 +17,7 @@ Here you'll find a list of class resources that will help you through various as
 - [Inadvertent Algorithmic Cruelty](http://meyerweb.com/eric/thoughts/2014/12/24/inadvertent-algorithmic-cruelty/)
 - [Well, That Escalated Quickly](http://meyerweb.com/eric/thoughts/2014/12/27/well-that-escalated-quickly/)
 - [Content For Kindness](http://www.sarawb.com/2015/09/10/everybody-hurts-content-for-kindness/)
+- [Vox Media Accessibility Guidelines](http://accessibility.voxmedia.com)
 
 ## Design Philosophy
 
