@@ -4,7 +4,7 @@ This assignment will teach you how to add Google fonts to your website and estab
 
 ### Due date
 
-This is due by 5 p.m. on Friday, Feb. 10, 2017
+This is due by 5 p.m. on Friday, Feb. 17, 2017
 
 ### Points possible
 

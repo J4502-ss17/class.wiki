@@ -6,7 +6,7 @@ This is the page you'll continue to build on throughout the semester. You will s
 
 ### Due date
 
-This is due by 5 p.m. on Friday, Jan. 27. 
+This is due by 5 p.m. on Friday, Feb. 3.
 
 ### Points possible
 
@@ -37,4 +37,4 @@ If you have any questions at all, feel free to ask. :+1:
 
 ### tl;dr:
 
-Build a website, post a picture of yourself on it, push it to GH-Pages, send us a link. Worth 25 points, 2.5 percent of your semester grade.
+Build a website, post a picture of yourself on it, push it to GH-Pages, send me a link. Worth 25 points, 2.5 percent of your semester grade.

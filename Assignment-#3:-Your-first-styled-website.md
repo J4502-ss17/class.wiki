@@ -6,7 +6,7 @@ Your site at this stage should be designed for mobile only. In Assignment 10, we
 
 ### Due date
 
-This is due by 5 p.m. on Friday, Feb. 3. 
+This is due by 5 p.m. on Friday, Feb. 10. 
 
 ### Points possible
 

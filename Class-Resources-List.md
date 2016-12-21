@@ -33,7 +33,6 @@ Here you'll find a list of class resources that will help you through various as
 
 ##Git and Github References
 - [Git Tutorials](https://www.atlassian.com/git/tutorials/)
-- [Hosting a Website with Github Pages (Treehouse link)](https://teamtreehouse.com/library/hosting-a-website-with-github-pages)
 - [A Guide to Using Github Pages](http://www.thinkful.com/learn/a-guide-to-using-github-pages/start/)
 - [Github Pages (Official Guide)](https://pages.github.com)
 
@@ -101,21 +100,20 @@ Here you'll find a list of class resources that will help you through various as
 
 ## Design Inspiration
 - [A Single Div](http://a.singlediv.com)
-- [The Serengeti Lion](http://ngm.nationalgeographic.com/serengeti-lion/index.html)
 - [Borderland](http://apps.npr.org/borderland/)
 - [Dogs of NYC](http://project.wnyc.org/dogs-of-nyc/)
 
 ## Google Maps API and tutorial information
 
-* [Using Google Fusion tables to build maps](https://newslab.withgoogle.com/lesson/5227871371001856)
-* [Google Maps documentation guide](https://developers.google.com/maps/documentation/embed/guide#overview)
-* [Google News Lab reporting tools](https://newslab.withgoogle.com/process/report)
-* [Google Street View resources](https://www.google.com/maps/streetview/)
-* [Streetview Embed](http://streetview-embed.appspot.com)
-* [Streetview Embed on Github](https://github.com/Filutkie/streetview-embed)
+- [Using Google Fusion tables to build maps](https://newslab.withgoogle.com/lesson/5227871371001856)
+- [Google Maps documentation guide](https://developers.google.com/maps/documentation/embed/guide#overview)
+- [Google News Lab reporting tools](https://newslab.withgoogle.com/process/report)
+- [Google Street View resources](https://www.google.com/maps/streetview/)
+- [Streetview Embed](http://streetview-embed.appspot.com)
+- [Streetview Embed on Github](https://github.com/Filutkie/streetview-embed)
 
 ## Mapping and Visualization
-* [Always Make A Map (But Don't Always Publish It)](https://docs.google.com/presentation/d/1aVccIDZz2prNA1stj4aGZPyC37k8rtjQgoXMGX7LyY8/edit#slide=id.g14d5aa5a22_0_106)
+- [Always Make A Map (But Don't Always Publish It)](https://docs.google.com/presentation/d/1aVccIDZz2prNA1stj4aGZPyC37k8rtjQgoXMGX7LyY8/edit#slide=id.g14d5aa5a22_0_106)
 
 ## The Creative Process
 - [McDonald's Theory](https://medium.com/@ienjoy/mcdonalds-theory-9216e1c9da7d#.h8pwnp6oc)

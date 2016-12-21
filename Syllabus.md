@@ -29,27 +29,27 @@ We'll be using Slack to facilitate communication about the class, but important 
 |Week|Class Dates|Topic|Due|
 |---|---|---|---|
 |1|Jan. 18|Intro to course, review syllabus and go over course expectations.|[Join Slack and Github](https://github.com/j4502-ss17/class/wiki/Assignment-%231:-Join-Slack-and-Github)|
-|2|Jan. 23|Introduction to HTML; Introduce Github and Atom||
-|2|Jan. 25|Build your first web page!|[First site](https://github.com/j4502-ss17/class/wiki/Assignment-%232:-Build-Your-First-Website)|
-|3|Jan. 30|Introduce semester project options; CSS||
-|3|Feb. 1|Build your first styled web page!| [Styled site](https://github.com/j4502-ss17/class/wiki/Assignment-%233:-Your-first-styled-website); [Meet with group](https://github.com/j4502-ss17/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|
-|4|Feb. 6|Color, contrast, balance||
-|4|Feb. 8|Typography|[Type and color assignment](https://github.com/j4502-ss17/class/wiki/Assignment-%235:-Type-and-color)|
-|5|Feb. 13|Usability and accessibility||
-|5|Feb. 15|Usability and accessibility|[Usability study](https://github.com/j4502-ss17/class/wiki/Assignment-%236:-Usability-Study)|
-|6|Feb. 20|HTML5|[Creative Brief](https://github.com/j4502-ss17/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|
-|6|Feb. 22|Workday for storyboards and mockups|[Storyboards and mockups](https://github.com/j4502-ss17/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|
-|7|Feb. 27|Intro to Flexbox||
-|7|March 1|Advanced Flexbox|[Flexbox assignment](https://github.com/j4502-ss17/class/wiki/Assignment-%2310:-Flexbox)|
-|8|March 6|Workday for first drafts||
-|8|March 8|Present first drafts|[First drafts](https://github.com/j4502-ss17/class/wiki/Assignment-%239:-First-Drafts)|
-|9|March 13|Responsive design/media queries||
-|9|March 15|Responsive design/media queries|[Responsive design assignment](https://github.com/j4502-ss17/class/wiki/Assignment-%2311:-Responsive-Design)|
-|10|March 20|CSS3 animations||
-|10|March 22|||
+|2|Jan. 23|Introduction to the Internet||
+|2|Jan. 25|Introduction to HTML||
+|3|Jan. 30|(X)HTML; Introduce semester project options||
+|3|Feb. 1|(X)HTML, Github and Atom|[First site](https://github.com/j4502-ss17/class/wiki/Assignment-%232:-Build-Your-First-Website); [Meet with group](https://github.com/j4502-ss17/class/wiki/Assignment-%233:-Meet-with-group,-create-channel)|
+|4|Feb. 6|CSS||
+|4|Feb. 8|CSS|[Styled site](https://github.com/j4502-ss17/class/wiki/Assignment-%234:-Your-first-styled-website)|
+|5|Feb. 13|Typography||
+|5|Feb. 15|Typography and grids|[Type and color assignment](https://github.com/j4502-ss17/class/wiki/Assignment-%235:-Type-and-color)|
+|6|Feb. 20|Usability and accessibility||
+|6|Feb. 22|Usability and accessibility|[Usability study](https://github.com/j4502-ss17/class/wiki/Assignment-%236:-Usability-Study)|
+|7|Feb. 27|HTML5||
+|7|March 1|TBA|[Creative Brief](https://github.com/j4502-ss17/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|
+|8|March 6|TBA||
+|8|March 8|Workday for storyboards and mockups|[Storyboards and mockups](https://github.com/j4502-ss17/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|
+|9|March 13|Intro to Flexbox||
+|9|March 15|Advanced Flexbox|[Flexbox assignment](https://github.com/j4502-ss17/class/wiki/Assignment-%2310:-Flexbox)|
+|10|March 20|Workday for first drafts||
+|10|March 22|Present first drafts|[First drafts](https://github.com/j4502-ss17/class/wiki/Assignment-%239:-First-Drafts)|
 |N/A|March 25-April 2|Spring Break. Throw a party. :surfer:||
-|11|April 3|||
-|11|April 5|||
+|11|April 3|Responsive design and CSS media queries||
+|11|April 5|TBA|[Responsive design assignment](https://github.com/j4502-ss17/class/wiki/Assignment-%2311:-Responsive-Design)|
 |12|April 10|Javascript||
 |12|April 12|jQuery|[Javascript and jQuery assignment](https://github.com/j4502-ss17/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|
 |13|April 17|Work day for second drafts|
@@ -65,16 +65,16 @@ We'll be using Slack to facilitate communication about the class, but important 
 |--Date--|Assignment Due by 5 p.m. (Central)|Points|
 |--------|--------------------------------------|------|
 |Jan. 20|[A1: Slack and Github](https://github.com/j4502-ss17/class/wiki/Assignment-%231:-Join-Slack-and-Github)|10|
-|Jan. 27|[A2: Your first site](https://github.com/j4502-ss17/class/wiki/Assignment-%232:-Build-Your-First-Website)|25|
-|Feb. 3|[A3: Your first styled site](https://github.com/j4502-ss17/class/wiki/Assignment-%233:-Your-first-styled-website)|35|
-|Feb. 5|[A4: Met with group and created #Group-Channel](https://github.com/j4502-ss17/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|10|
-|Feb. 10|[A5: Type and color](https://github.com/j4502-ss17/class/wiki/Assignment-%235:-Type-and-color)|40|
+|Feb. 3|[A2: Your first site](https://github.com/j4502-ss17/class/wiki/Assignment-%232:-Build-Your-First-Website)|25|
+|Feb. 10|[A3: Met with group and created #Group-Channel](https://github.com/j4502-ss17/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|10|
+|Feb. 5|[A4: Your first styled site](https://github.com/j4502-ss17/class/wiki/Assignment-%233:-Your-first-styled-website)|35|
+|Feb. 17|[A5: Type and color](https://github.com/j4502-ss17/class/wiki/Assignment-%235:-Type-and-color)|40|
 |Feb. 15|[A6: Usability study](https://github.com/j4502-ss17/class/wiki/Assignment-%236:-Usability-Study)|100|
-|Feb. 20|[A7: Creative brief](https://github.com/j4502-ss17/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|50|
-|Feb. 26|[A8: Storyboards and Mockups](https://github.com/j4502-ss17/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|75|
-|March 3|[A9: Flexbox](https://github.com/j4502-ss17/class/wiki/Assignment-%239:-Flexbox) |50|
-|March 8|[A10: First Drafts](https://github.com/j4502-ss17/class/wiki/Assignment-%2310:-First-Drafts)|75|
-|March 17|[A11: Responsive Design](https://github.com/j4502-ss17/class/wiki/Assignment-%2311:-Responsive-Design)|50|
+|March 6|[A7: Creative brief](https://github.com/j4502-ss17/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|50|
+|March 12|[A8: Storyboards and Mockups](https://github.com/j4502-ss17/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|75|
+|March 17|[A9: Flexbox](https://github.com/j4502-ss17/class/wiki/Assignment-%239:-Flexbox) |50|
+|March 22|[A10: First Drafts](https://github.com/j4502-ss17/class/wiki/Assignment-%2310:-First-Drafts)|75|
+|April 7|[A11: Responsive Design](https://github.com/j4502-ss17/class/wiki/Assignment-%2311:-Responsive-Design)|50|
 |April 14|[A12: Javascript](https://github.com/j4502-ss17/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|20|
 |April 19|[A13: Second Drafts](https://github.com/j4502-ss17/class/wiki/Assignment-%2313:-Second-Drafts)|75|
 |April 24|[A14: Second Draft Critiques](https://github.com/j4502-ss17/class/wiki/Assignment-%2314:-Second-Draft-Critique)|25|
@@ -109,21 +109,22 @@ Note: the final is a huge part of your grade. If you do well on the assignments 
 
 The following grading system will be used for both undergraduates and grad students. That is, graduate students will have +/- grading.
 
-* 93-100 A
-* 90-92 A-
+* 98-100 A+
+* 94-97 A
+* 90-93 A-
 * 88-89 B+
-* 82-87 B
-* 80-81 B-
+* 84-87 B
+* 80-83 B-
 * 78-79 C+
-* 72-77 C
-* 70-71 C-
+* 74-77 C
+* 70-73 C-
 * 68-69 D+
-* 62-67 D
-* 60-61 D-
+* 64-67 D
+* 60-63 D-
 * 59 and below, F.
 
 #### Classroom technology
-Our class is held in a computer lab, and you are welcome to bring your laptop to class. We will be using computers to work through examples and teach coding. In addition we realize technology can help you follow discussions. You may take notes on your computer, tweet observations of what people around us are saying, save bookmarks to links mentioned and look up answers to questions raised. That’s fine during most of our classes. But if we sense that you’re routinely distracted from what’s going on in class, we’ll call you on it.
+Our class is held in a computer lab, and you are welcome to bring your laptop to class. We will be using computers to work through examples and teach coding. In addition I realize technology can help you follow discussions. You may take notes on your computer, tweet observations of what people around us are saying, save bookmarks to links mentioned and look up answers to questions raised. That’s fine during most of our classes. But if I sense that you’re routinely distracted from what’s going on in class, I'll call you on it.
 
 #### Extra credit
 This course will have three small extra credit assignments, to be posted later in the semester. You can complete two of the three, for a total of 40 points extra credit (4 percent of your grade).

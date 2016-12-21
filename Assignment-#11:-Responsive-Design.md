@@ -4,7 +4,7 @@ This assignment will show us that you can use media queries, building on the Fle
 
 ### Due date
 
-This is due by 5 p.m. on Friday, March 17
+This is due by 5 p.m. on Friday, April 7
 
 ### Points possible
 
