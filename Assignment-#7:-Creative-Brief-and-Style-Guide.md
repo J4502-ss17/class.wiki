@@ -3,7 +3,7 @@
 This assignment will lay the foundation for your team's final project. While small tweaks are okay, it's important to use your creative brief as a reference point. Why? This helps your team avoid scope creep, feature bloat and panic at the end of the semester.
 
 ### Due date
-This assignment is due by 5 p.m. on Monday, March 6.
+This assignment is due by 5 p.m. on Monday, Feb. 27.
 
 ### Points possible
 
