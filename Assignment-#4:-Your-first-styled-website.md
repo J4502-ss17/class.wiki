@@ -24,11 +24,9 @@ Style your content using CSS, in an external stylesheet. You must include:
 
 * Type: change in type: size, weight, color, alignment. You must use system fonts and define a font stack (see references on delicious to tell what's a web safe font). Define a font style for paragraphs and headings.
 
-* Links: Change the default browser style. Add active, hover, and visited styles.
+* Links/Navigation: Display vertically on mobile. Remove default browser styles (bullets) and make sure that they can be distinguished from one another visually. 
 
 * Image: remove the border from your linked image (don’t forget this one; it doesn’t show up by default on most Mac browsers).
-
-* Navigation: remove bullets from navigation.
 
 * Background: Give something on the page a background color or background image
 
@@ -36,7 +34,7 @@ You must validate your HTML and CSS.
 
 You must use an external style sheet.
 
-**Note: We are not grading your site on how well it's designed — really.** This assignment is just to make sure you know how to style content using CSS.
+**Note: I am not grading your site on how well it's designed — really.** This assignment is just to make sure you know how to style content using CSS.
 
 ###Grading:
 
