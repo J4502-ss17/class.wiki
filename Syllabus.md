@@ -65,15 +65,15 @@ We'll be using Slack to facilitate communication about the class, but important 
 |--Date--|Assignment Due by 5 p.m. (Central)|Points|
 |--------|--------------------------------------|------|
 |Jan. 20|[A1: Slack and Github](https://github.com/j4502-ss17/class/wiki/Assignment-%231:-Join-Slack-and-Github)|10|
-|Feb. 3|[A2: Your first site](https://github.com/j4502-ss17/class/wiki/Assignment-%232:-Build-Your-First-Website)|25|
-|Feb. 10|[A3: Met with group and created #Group-Channel](https://github.com/j4502-ss17/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|10|
-|Feb. 5|[A4: Your first styled site](https://github.com/j4502-ss17/class/wiki/Assignment-%233:-Your-first-styled-website)|35|
-|Feb. 17|[A5: Type and color](https://github.com/j4502-ss17/class/wiki/Assignment-%235:-Type-and-color)|40|
-|Feb. 15|[A6: Usability study](https://github.com/j4502-ss17/class/wiki/Assignment-%236:-Usability-Study)|100|
-|March 6|[A7: Creative brief](https://github.com/j4502-ss17/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|50|
-|March 12|[A8: Storyboards and Mockups](https://github.com/j4502-ss17/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|75|
-|March 17|[A9: Flexbox](https://github.com/j4502-ss17/class/wiki/Assignment-%239:-Flexbox) |50|
-|March 22|[A10: First Drafts](https://github.com/j4502-ss17/class/wiki/Assignment-%2310:-First-Drafts)|75|
+|Jan. 27|[A2: Your first site](https://github.com/j4502-ss17/class/wiki/Assignment-%232:-Build-Your-First-Website)|25|
+|Feb. 3|[A3: Your first styled site](https://github.com/j4502-ss17/class/wiki/Assignment-%233:-Your-first-styled-website)|35|
+|Feb. 5|[A4: Met with group and created #Group-Channel](https://github.com/j4502-ss17/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|10|
+|Feb. 10|[A5: Type and color](https://github.com/j4502-ss17/class/wiki/Assignment-%235:-Type-and-color)|40|
+|Feb. 17|[A6: Usability study](https://github.com/j4502-ss17/class/wiki/Assignment-%236:-Usability-Study)|100|
+|Feb. 27|[A7: Creative brief](https://github.com/j4502-ss17/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|50|
+|March 5|[A8: Storyboards and Mockups](https://github.com/j4502-ss17/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|75|
+|March 15|[A9: First Drafts](https://github.com/j4502-ss17/class/wiki/Assignment-%239:-First-Drafts)|75|
+|March 24|[A10: Flexbox](https://github.com/j4502-ss17/class/wiki/Assignment-%2310:-Flexbox) |50|
 |April 7|[A11: Responsive Design](https://github.com/j4502-ss17/class/wiki/Assignment-%2311:-Responsive-Design)|50|
 |April 14|[A12: Javascript](https://github.com/j4502-ss17/class/wiki/Assignment-%2312:-Javascript-and-jQuery)|20|
 |April 19|[A13: Second Drafts](https://github.com/j4502-ss17/class/wiki/Assignment-%2313:-Second-Drafts)|75|
