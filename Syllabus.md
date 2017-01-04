@@ -32,7 +32,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 |2|Jan. 23|Introduction to HTML||
 |2|Jan. 25|Github and Atom; build your first website|[First site](https://github.com/j4502-ss17/class/wiki/Assignment-%232:-Build-Your-First-Website)|
 |3|Jan. 30|Intro to CSS; Introduce semester project options||
-|3|Feb. 1|CSS|[Meet with group](https://github.com/j4502-ss17/class/wiki/Assignment-%233:-Meet-with-group,-create-channel); [Styled site](https://github.com/j4502-ss17/class/wiki/Assignment-%234:-Your-first-styled-website)|
+|3|Feb. 1|CSS|[Styled site](https://github.com/j4502-ss17/class/wiki/Assignment-%233:-Your-first-styled-website); [Meet with group](https://github.com/j4502-ss17/class/wiki/Assignment-%234:-Meet-with-group,-create-channel)|
 |4|Feb. 6|Color and Contrast||
 |4|Feb. 8|Typography|[Type and color assignment](https://github.com/j4502-ss17/class/wiki/Assignment-%235:-Type-and-color)|
 |5|Feb. 13|Usability and Accessibility||
