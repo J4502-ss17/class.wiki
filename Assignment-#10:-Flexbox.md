@@ -4,7 +4,7 @@ This assignment will teach you how to implement Flexbox to make your site respon
 
 ### Due date
 
-This is due by 5 p.m. on Friday, March 17.
+This is due by 5 p.m. on Friday, March 24.
 
 ### Points possible
 
