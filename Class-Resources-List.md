@@ -4,7 +4,7 @@ Here you'll find a list of class resources that will help you through various as
 - [Resilient Web Design](https://resilientwebdesign.com)
 - [How to Code in HTML5 and CSS3](http://howtocodeinhtml.com)
 
-## Web Philosophy
+## Web Philosophy and History
 
 - [A Dao of Web Design](http://alistapart.com/article/dao)
 - [The Slow Web](http://jackcheng.com/the-slow-web)
@@ -12,6 +12,7 @@ Here you'll find a list of class resources that will help you through various as
 - [Continuum](https://adactio.com/journal/6692/)
 - [Content Display Patterns](http://danielmall.com/articles/content-display-patterns/)
 - [The Long Web](http://aneventapart.com/news/post/the-long-web-by-jeremy-keith-an-event-apart-video)
+- [What Comes Next is the Future](https://vimeo.com/177267839)
 
 ## Designing With Kindness
 - [Inadvertent Algorithmic Cruelty](http://meyerweb.com/eric/thoughts/2014/12/24/inadvertent-algorithmic-cruelty/)
