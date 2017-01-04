@@ -29,24 +29,24 @@ We'll be using Slack to facilitate communication about the class, but important 
 |Week|Class Dates|Topic|Due|
 |---|---|---|---|
 |1|Jan. 18|Intro to course, review syllabus and go over course expectations.|[Join Slack and Github](https://github.com/j4502-ss17/class/wiki/Assignment-%231:-Join-Slack-and-Github)|
-|2|Jan. 23|Introduction to the Internet||
-|2|Jan. 25|Introduction to HTML||
-|3|Jan. 30|(X)HTML; Introduce semester project options||
-|3|Feb. 1|(X)HTML, Github and Atom|[First site](https://github.com/j4502-ss17/class/wiki/Assignment-%232:-Build-Your-First-Website); [Meet with group](https://github.com/j4502-ss17/class/wiki/Assignment-%233:-Meet-with-group,-create-channel)|
-|4|Feb. 6|CSS||
-|4|Feb. 8|CSS|[Styled site](https://github.com/j4502-ss17/class/wiki/Assignment-%234:-Your-first-styled-website)|
-|5|Feb. 13|Typography||
-|5|Feb. 15|Typography and grids|[Type and color assignment](https://github.com/j4502-ss17/class/wiki/Assignment-%235:-Type-and-color)|
-|6|Feb. 20|Usability and accessibility||
-|6|Feb. 22|Usability and accessibility|[Usability study](https://github.com/j4502-ss17/class/wiki/Assignment-%236:-Usability-Study)|
-|7|Feb. 27|HTML5||
-|7|March 1|TBA|[Creative Brief](https://github.com/j4502-ss17/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|
-|8|March 6|TBA||
-|8|March 8|Workday for storyboards and mockups|[Storyboards and mockups](https://github.com/j4502-ss17/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|
-|9|March 13|Intro to Flexbox||
-|9|March 15|Advanced Flexbox|[Flexbox assignment](https://github.com/j4502-ss17/class/wiki/Assignment-%2310:-Flexbox)|
-|10|March 20|Workday for first drafts||
-|10|March 22|Present first drafts|[First drafts](https://github.com/j4502-ss17/class/wiki/Assignment-%239:-First-Drafts)|
+|2|Jan. 23|Introduction to HTML||
+|2|Jan. 25|Github and Atom; build your first website|[First site](https://github.com/j4502-ss17/class/wiki/Assignment-%232:-Build-Your-First-Website)|
+|3|Jan. 30|Intro to CSS; Introduce semester project options||
+|3|Feb. 1|CSS|[Meet with group](https://github.com/j4502-ss17/class/wiki/Assignment-%233:-Meet-with-group,-create-channel); [Styled site](https://github.com/j4502-ss17/class/wiki/Assignment-%234:-Your-first-styled-website)|
+|4|Feb. 6|Color and Contrast||
+|4|Feb. 8|Typography|[Type and color assignment](https://github.com/j4502-ss17/class/wiki/Assignment-%235:-Type-and-color)|
+|5|Feb. 13|Usability and Accessibility||
+|5|Feb. 15|Usability and Accessibility|[Usability study](https://github.com/j4502-ss17/class/wiki/Assignment-%236:-Usability-Study)|
+|6|Feb. 20|HTML5||
+|6|Feb. 22|Mobile Considerations|[Creative Brief](https://github.com/j4502-ss17/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|
+|7|Feb. 27|Designing for Crisis||
+|7|March 1|Workday for storyboards and mockups|[Storyboards and mockups](https://github.com/j4502-ss17/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|
+|8|March 6|The Resilient Web||
+|8|March 8|TBA||
+|9|March 13|Workday for first drafts||
+|9|March 15|Present First Drafts|[First drafts](https://github.com/j4502-ss17/class/wiki/Assignment-%239:-First-Drafts)|
+|10|March 20|Intro to Flexbox||
+|10|March 22|Advanced Flexbox|[Flexbox assignment](https://github.com/j4502-ss17/class/wiki/Assignment-%2310:-Flexbox)|
 |N/A|March 25-April 2|Spring Break. Throw a party. :surfer:||
 |11|April 3|Responsive design and CSS media queries||
 |11|April 5|TBA|[Responsive design assignment](https://github.com/j4502-ss17/class/wiki/Assignment-%2311:-Responsive-Design)|
