@@ -115,6 +115,8 @@ Here you'll find a list of class resources that will help you through various as
 
 ## Mapping and Visualization
 - [Always Make A Map (But Don't Always Publish It)](https://docs.google.com/presentation/d/1aVccIDZz2prNA1stj4aGZPyC37k8rtjQgoXMGX7LyY8/edit#slide=id.g14d5aa5a22_0_106)
+- [The Data Visualization Catalogue](http://www.datavizcatalogue.com/index.html)
+- [Ann K. Emery's Chart Choosing Tool](http://annkemery.com/essentials/)
 
 ## The Creative Process
 - [McDonald's Theory](https://medium.com/@ienjoy/mcdonalds-theory-9216e1c9da7d#.h8pwnp6oc)
