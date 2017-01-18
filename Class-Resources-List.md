@@ -104,6 +104,11 @@ Here you'll find a list of class resources that will help you through various as
 - [Borderland](http://apps.npr.org/borderland/)
 - [Dogs of NYC](http://project.wnyc.org/dogs-of-nyc/)
 
+## Video Inspiration 
+- #[Jeffrey Zeldman: 20 years of Web Design and Community](https://vimeo.com/104641191)
+- #[The Future Mundane](https://vimeo.com/139358108)
+- #[Webstock ‘13: Mike Monteiro - How Designers Destroyed the World](https://vimeo.com/68470326)
+
 ## Google Maps API and tutorial information
 
 - [Using Google Fusion tables to build maps](https://newslab.withgoogle.com/lesson/5227871371001856)
