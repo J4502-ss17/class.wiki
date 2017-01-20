@@ -12,7 +12,7 @@ As we are planning to use Slack for a communications channel for J4502, I though
 
 ###Channels
 
-The basic way Slack organizes conversations is on channels, which you see in your sidebar as hashtags (pound signs, octothorps, #). We will have two main channels, #robs-class and #elizabeths-class, as well as a #notifications channel. We will also have you create channels for each class team.  
+The basic way Slack organizes conversations is on channels, which you see in your sidebar as hashtags (pound signs, octothorps, #). We will have one main channel, #announcements, as well as a #funtime channel for chitchat, cat gifs and notifications about free food. I will also have you create channels for each class team.  
 
 ###Channels and Notifications
 
