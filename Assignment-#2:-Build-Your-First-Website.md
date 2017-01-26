@@ -31,7 +31,7 @@ Total: 25 points
 
 **Note: Assignments not turned in by their due date drop a letter grade for each day late.**
 
-Send your link from Github Pages to Rob via DM on Slack.
+**Turning it in**: Send your link from Github Pages to Rob via DM on Slack.
 
 If you have any questions at all, feel free to ask. :+1:
 
