@@ -23,3 +23,41 @@ Here are some links to partner sites that I think demonstrate what we are after:
 * https://kenyarelief.org/     
 * http://www.rainbownetwork.org/     
 * https://www.partnersforcare.org/
+
+## Reporting on Race and Agriculture 
+
+From Bill Allen's description: Our class of six to eight students will go on an intensive, collaborative field-reporting journey researching and storytelling about issues surrounding race and the U.S. food system.* After 10 weeks of preparatory classes, our team, guided by J-School faculty, will travel over the 2017 spring break to the South (Arkansas, Mississippi, Alabama and Louisiana), conducting interviews and gathering other material needed for multimedia stories about the politics, history, methods, economics and lives of African-American farmers.
+
+We will examine culture, economic and social justice issues within the food system while using a wide range of media tools to tell the human side of the story and report on potential solutions. This is a significantly under-covered story. The interdisciplinary makeup of faculty and students from several backgrounds (academically and culturally) will enable us to forge new understandings about working together — to learn, take on difficult challenges, and communicate among ourselves and with broader audiences.
+
+One goal of this special project is to produce a ground-breaking package of multimedia stories that will bring public and media attention to one of the tragedies of the U.S. food system: an underclass of farmers discriminated against based on race. Under faculty guidance, students will produce written, audio and video stories as well as medium-length documentaries. We hope to have these presented to the world on a dedicated project website.
+
+If successful, we hope this project serves as a pilot program that can be repeated in future semesters at Mizzou for our students to tell the stories of Hispanic, Native American, Asian and other minority farmers in the United States.
+
+## Jefferson City beat 
+
+## Bur Oak 
+
+## Mindfulness in Law Society 
+
+Mindfulness in Law Society
+
+The Mindfulness in Law Society (MILS) seeks to improve the mental health and well-being of lawyers, law students, faculty, Judges, and others in the legal community across the nation by building a community of like-minded professionals and promoting mindful practices. MILS is a national organization that exists to offer centralized resources for all those seeking to create or enhance a mindfulness practice or program for themselves, their law firms, or within the legal academy. At the beginning of 2016 MILS established a temporary website through “Wordpress”. Currently, this URL www.mindfulnessinlawsociety.com redirects to: https://mindfulnessinlawsocietywordpresscom.wordpress.com/.
+
+In the coming year we expect to increase our national presence significantly. The goal of this project is to professionalize the design and upgrade the functionality of our website. We ultimately need to upgrade from the current “Wordpress” version (moving away from the Wordpress design limitations), in favor of a more robust site that offers a more dynamic interface.
+
+Web developers will include the following tasks: • Migration of all current content from the existing Wordpress site (URL above).
+
+• Integration of the Student Division of MILS (http://sites.gsu.edu/mils/) content into the new site.
+
+• Collect member information online.
+
+• Include a directory of members.
+
+• Conduct member polls.
+
+• Include a contact us form.
+
+• Have a news feed on the front page.
+
+Contacts: Rebecca Simon – primary contact for questions related to Wordpress technicalities: rsimon@swlaw.edu Richard Reuben – on site contact at Missouri, primary contact for content-related questions: ReubenR@missouri.edu
