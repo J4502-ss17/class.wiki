@@ -3,11 +3,11 @@ By 5 p.m. Wednesday, Feb. 1, send your top three preferences ranked to Rob via S
 
 **Example:**
 
-1. Method M Films — I am a documentary journalism major and want to be a part of designing for this project.
+1. Jeff City beat project — I worked as a state government reporter and want to help local newspapers access this news.
 
-2. Columbia Access Television — I had an internship at a community television station this summer and would bring that knowledge to this project.
+2. Mobility Worldwide — I have an interest in services for international clients, and worked with the MU Office of Disability Services in the past.
 
-3. Missouri Student Media — I worked for MUTV during my freshman and sophomore years and want to see the web presence improved.
+3. Bur Oak Brewing — I'm a strat-comm student looking for experience in designing sites for a wide range of audiences.
 
 
 ## Mobility Worldwide
@@ -34,7 +34,13 @@ One goal of this special project is to produce a ground-breaking package of mult
 
 If successful, we hope this project serves as a pilot program that can be repeated in future semesters at Mizzou for our students to tell the stories of Hispanic, Native American, Asian and other minority farmers in the United States.
 
-## Jefferson City beat 
+## Missouri statewide news service
+
+We are looking for an online home for a new, multiplatform news operation that the university is operating at the state capitol.
+
+It’s an exciting operation that includes students from print, broadcast, convergence and more. We produce news for the campus-based news organizations (Missourian, KOMU, KBIA), and also make our content available to newspapers statewide, radio stations in the state and possibly other TV stations as well. We’re looking for a site that would be permanent home for all of the material we create, that could be a place where other news organizations come to get our material (text, audio, photos, video) and possibly also a site the public would visit, though that’s not the priority right now.
+
+We’re still inventing what this will be, so you have a chance to help us create something new for the J School.
 
 ## Bur Oak 
 
