@@ -48,7 +48,13 @@ We’re still inventing what this will be, so you have a chance to help us creat
 
 Contact: David Herzog, herzogd@rjionline.org
 
-## Bur Oak 
+## Bur Oak Brewing Company Website
+ 
+Bur Oak Brewing Company opened for business in May, 2014. Our beers are distributed throughout Missouri and Illinois. With each new year, Bur Oak Brewing Company has continued to expand into new markets and release distinct styles of craft beer that fans throughout the Midwest have come to know and love. We are named after the 350-year-old champion bur oak tree located just outside of Columbia, Missouri near the Missouri River. “The Big Tree”, as it’s known to locals, has stood the test of time and is a symbol of community. The tree represents our deep commitment to craft and community. Our mission is to brew meticulously-crafted, stylistic beers that bring people together as we promote a lifestyle that honors tradition, relationships and good work. Or as we call it, living a life “well crafted”.
+ 
+Our website was initially designed and built in 2014 by MayeCreate, a small marketing agency in Columbia, Missouri. The site is built on a Wordpress platform. Our goal is to update the site to make it more user-friendly, content-rich and aesthetically appealing. We would like to feature more current and upcoming events and spotlight new beer releases. We would also like a way to feature our blog and video content so it is not as hidden within the site. Finally, we would like to integrate our online merchandise (currently offered through Shopify on an external site) into the site using the Square payment and inventory system we use at our brewery taproom.
+
+Contact: Brandon Butcher, brandon@buroakbeer.com 
 
 ## MUJW
 
