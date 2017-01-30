@@ -24,9 +24,11 @@ Here are some links to partner sites that I think demonstrate what we are after:
 * http://www.rainbownetwork.org/     
 * https://www.partnersforcare.org/
 
+Contact: Terry Furstenau, President of the Board, Mobility Worldwide MO-Columbia. tfurstenau@gmail.com
+
 ## Reporting on Race and Agriculture 
 
-From Bill Allen's description: Our class of six to eight students will go on an intensive, collaborative field-reporting journey researching and storytelling about issues surrounding race and the U.S. food system.* After 10 weeks of preparatory classes, our team, guided by J-School faculty, will travel over the 2017 spring break to the South (Arkansas, Mississippi, Alabama and Louisiana), conducting interviews and gathering other material needed for multimedia stories about the politics, history, methods, economics and lives of African-American farmers.
+From Bill Allen's description: Our class of six to eight students will go on an intensive, collaborative field-reporting journey researching and storytelling about issues surrounding race and the U.S. food system. After 10 weeks of preparatory classes, our team, guided by J-School faculty, will travel over the 2017 spring break to the South (Arkansas, Mississippi, Alabama and Louisiana), conducting interviews and gathering other material needed for multimedia stories about the politics, history, methods, economics and lives of African-American farmers.
 
 We will examine culture, economic and social justice issues within the food system while using a wide range of media tools to tell the human side of the story and report on potential solutions. This is a significantly under-covered story. The interdisciplinary makeup of faculty and students from several backgrounds (academically and culturally) will enable us to forge new understandings about working together — to learn, take on difficult challenges, and communicate among ourselves and with broader audiences.
 
@@ -34,17 +36,43 @@ One goal of this special project is to produce a ground-breaking package of mult
 
 If successful, we hope this project serves as a pilot program that can be repeated in future semesters at Mizzou for our students to tell the stories of Hispanic, Native American, Asian and other minority farmers in the United States.
 
+Contact: Bill Allen, allenwi@missouri.edu
+
 ## Missouri statewide news service
 
 We are looking for an online home for a new, multiplatform news operation that the university is operating at the state capitol.
 
 It’s an exciting operation that includes students from print, broadcast, convergence and more. We produce news for the campus-based news organizations (Missourian, KOMU, KBIA), and also make our content available to newspapers statewide, radio stations in the state and possibly other TV stations as well. We’re looking for a site that would be permanent home for all of the material we create, that could be a place where other news organizations come to get our material (text, audio, photos, video) and possibly also a site the public would visit, though that’s not the priority right now.
 
-We’re still inventing what this will be, so you have a chance to help us create something new for the J School.
+We’re still inventing what this will be, so you have a chance to help us create something new for the J School. 
+
+Contact: David Herzog, herzogd@rjionline.org
 
 ## Bur Oak 
 
 ## MUJW
+
+At the Missouri Urban Journalism Workshop, high school students from around the country work together with the guidance of professional journalists to produce stories, photos and broadcasts. MUJW is sponsored by the Dow Jones News Fund and takes place at the University of Missouri – Columbia. Read some of the workshoppers’ favorite quotes from sources, experiences and moments using the hashtag #MUJW Twitter. The next MUJW will take place in July 2017. The workshop is open to exceptional sophomores but junior/senior status is preferred. 
+
+We’ve typically used Wordpress, with limited customization, to house our work from the weeklong workshops. I don’t know exactly what sort of topic we’ll have for this year’s workshop yet. We typically decide that in early April, but given recent news events we could easily have lots of fodder and ideas. 
+
+Here’s the [most recent site of student work from July](https://mujw2016.wordpress.com).
+ 
+And, a few from years before: 
+
+* [2015](https://mujw2015.wordpress.com)
+
+* [2014](https://mujw2014.wordpress.com)
+
+* [2013](https://2013urbanpioneer.wordpress.com)
+
+We almost always have a page for staff and workshop participants, a page of sponsors and our digital archive. Those would be things we could work on now, though we’d likely need to add to it in late spring. 
+
+For the landing page that we’re hoping to setup off the Missouri School of Journalism site, we are collecting “behind the scene” photos and I hope to have a few testimonials from past participants and/or coaches. 
+
+The idea being that we want more than what you see here. I’m hoping to collect whatever I can find from past groups to give prospective participants and parents an idea of what we do. 
+
+Contact: Laura Johnston, johnstonlc@missouri.edu
 
 ## Mindfulness in Law Society 
 
