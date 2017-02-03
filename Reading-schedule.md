@@ -7,3 +7,6 @@ Krug references [Don't Make Me Think Revisited](http://www.amazon.com/gp/product
 |Jan. 18|Intro to class|[Keith, chapter 1](https://resilientwebdesign.com/chapter1/)|
 |Jan. 23|Introduction to HTML and XHTML|Wielgosik, Ch. 1-2|
 |Jan. 25|Atom and Github|Wielgosik, Ch. 3; CodeAcademy, Lesson: Basic Git Workflow https://www.codecademy.com/learn/learn-git|
+|Jan. 23|Introduction to HTML and XHTML|Wielgosik, Ch. 1-2|
+|Feb. 1|CSS|Wielgosik, Ch. 6-7|
+|Feb. 6|Design Principles|Keith, chapters 1-2|
