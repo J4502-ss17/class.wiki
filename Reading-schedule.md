@@ -10,5 +10,5 @@ Krug references [Don't Make Me Think Revisited](http://www.amazon.com/gp/product
 |Jan. 23|Introduction to HTML and XHTML|Wielgosik, Ch. 1-2|
 |Feb. 1|CSS|Wielgosik, Ch. 6-7|
 |Feb. 6|Design Principles|Keith, chapters 1-2|
-|Feb. 13|Usability|Krug, ch. 2-3, 6, 10; http://www.niemanlab.org/2015/12/usability-overtakes-design/, http://www.poynter.org/2012/new-poynter-eyetrack-research-reveals-how-people-read-news-on-tablets/191875/|
+|Feb. 13|Usability|Krug, ch. 2-3, 6, 10; http://www.niemanlab.org/2015/12/usability-overtakes-design/|
 |Feb. 15|Accessibility|https://backchannel.com/all-technology-is-assistive-ac9f7183c8cd#.n1y58be2p, http://alistapart.com/article/reframing-accessibility-for-the-web|
