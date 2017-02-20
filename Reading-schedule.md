@@ -12,3 +12,4 @@ Krug references [Don't Make Me Think Revisited](http://www.amazon.com/gp/product
 |Feb. 6|Design Principles|Keith, chapters 1-2|
 |Feb. 13|Usability|Krug, ch. 2-3, 6, 10; http://www.niemanlab.org/2015/12/usability-overtakes-design/|
 |Feb. 15|Accessibility|https://backchannel.com/all-technology-is-assistive-ac9f7183c8cd#.n1y58be2p, http://alistapart.com/article/reframing-accessibility-for-the-web|
+|Feb. 20|HTML5|http://thehistoryoftheweb.com/brief-history-hypertext/ , https://www.theatlantic.com/technology/archive/2014/05/in-search-of-the-proto-memex/371385/|
