@@ -46,7 +46,7 @@ It’s an exciting operation that includes students from print, broadcast, conve
 
 We’re still inventing what this will be, so you have a chance to help us create something new for the J School. 
 
-Contact: David Herzog, herzogd@rjionline.org
+Contact: Mark Horvit, horvitm@missouri.edu
 
 ## Bur Oak Brewing Company Website
  
