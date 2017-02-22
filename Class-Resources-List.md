@@ -10,7 +10,6 @@ Here you'll find a list of class resources that will help you through various as
 - [The Slow Web](http://jackcheng.com/the-slow-web)
 - [The Web We Have To Save](https://medium.com/matter/the-web-we-have-to-save-2eb1fe15a426#.qwq77canx)
 - [Continuum](https://adactio.com/journal/6692/)
-- [Content Display Patterns](http://danielmall.com/articles/content-display-patterns/)
 - [The Long Web](http://aneventapart.com/news/post/the-long-web-by-jeremy-keith-an-event-apart-video)
 - [What Comes Next is the Future](https://vimeo.com/177267839)
 
@@ -31,6 +30,7 @@ Here you'll find a list of class resources that will help you through various as
 - [How Designers Destroyed the World](https://vimeo.com/68470326)
 - [Researching Design Systems](http://danielmall.com/articles/researching-design-systems/)
 - [On Writing Less Damn Code](http://www.heydonworks.com/article/on-writing-less-damn-code)
+- [Content Display Patterns](http://danielmall.com/articles/content-display-patterns/)
 
 ##Git and Github References
 - [Git Tutorials](https://www.atlassian.com/git/tutorials/)
@@ -105,9 +105,9 @@ Here you'll find a list of class resources that will help you through various as
 - [Dogs of NYC](http://project.wnyc.org/dogs-of-nyc/)
 
 ## Video Inspiration 
-- #[Jeffrey Zeldman: 20 years of Web Design and Community](https://vimeo.com/104641191)
-- #[The Future Mundane](https://vimeo.com/139358108)
-- #[Webstock ‘13: Mike Monteiro - How Designers Destroyed the World](https://vimeo.com/68470326)
+- [Jeffrey Zeldman: 20 years of Web Design and Community](https://vimeo.com/104641191)
+- [The Future Mundane](https://vimeo.com/139358108)
+- [Webstock ‘13: Mike Monteiro - How Designers Destroyed the World](https://vimeo.com/68470326)
 
 ## Google Maps API and tutorial information
 
