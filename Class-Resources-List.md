@@ -141,6 +141,7 @@ Here you'll find a list of class resources that will help you through various as
 - [UI Faces](http://uifaces.com/)
 
 ## Storyboard Resources
+- [Prototyping: Fake It Till You Make It (Apple)](https://developer.apple.com/videos/play/design/12/)
 - [Interface Sketch Templates](http://www.interfacesketch.com)
 - [Draw.io sketching website](https://www.draw.io)
 
