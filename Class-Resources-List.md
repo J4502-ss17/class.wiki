@@ -19,6 +19,7 @@ Here you'll find a list of class resources that will help you through various as
 - [Content For Kindness](http://www.sarawb.com/2015/09/10/everybody-hurts-content-for-kindness/)
 - [What Would a Human Do?](http://meyerweb.com/eric/thoughts/2017/02/17/preview-video-what-would-a-human-do/)
 - [Vox Media Accessibility Guidelines](http://accessibility.voxmedia.com)
+- [Getting Started with VoiceOver](https://bocoup.com/blog/getting-started-with-voiceover-accessibility)
 
 ## Design Philosophy
 
