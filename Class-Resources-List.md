@@ -103,9 +103,14 @@ Here you'll find a list of class resources that will help you through various as
 - [The Internet with a Human Face](http://idlewords.com/talks/internet_with_a_human_face.htm)
 
 ## Design Inspiration
+- [Empire Of the Air](http://www.londonreconnections.com/2016/empire-of-the-air-the-imperial-airship-service/)
 - [A Single Div](http://a.singlediv.com)
 - [Borderland](http://apps.npr.org/borderland/)
 - [Dogs of NYC](http://project.wnyc.org/dogs-of-nyc/)
+- [Beyond the Breach](http://www.espn.com/espn/feature/story/_/id/13479768/wright-thompson-life-loss-renewal-new-orleans-10-years-hurricane-katrina)
+- [Stuck in Seattle](https://www.bloomberg.com/graphics/2015-bertha/)
+- [SB Nation's World Cup Bracket 2014](http://www.sbnation.com/a/world-cup-bracket-2014)
+- [The Web is Read/Write](http://www.fullcreammilk.co.uk/speaking/readwrite/script.html)
 
 ## Video Inspiration 
 - [Jeffrey Zeldman: 20 years of Web Design and Community](https://vimeo.com/104641191)
@@ -154,3 +159,4 @@ Here you'll find a list of class resources that will help you through various as
 - [Do websites need to look exactly the same in every browser?](http://dowebsitesneedtolookexactlythesameineverybrowser.com)
 - [Should I use a carousel?](http://shouldiuseacarousel.com)
 - [How To Pronounce "Gif"](http://i.imgur.com/Um74r.gif)
+- ["Typography isn't a pressing issue"](http://37.media.tumblr.com/fbb3399aecab1ee9c7216af21d3e2127/tumblr_mp09hhdUyu1rodxovo1_400.gif)
