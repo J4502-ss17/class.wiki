@@ -90,9 +90,6 @@ Here you'll find a list of class resources that will help you through various as
 - [A Few Basic Typefaces](http://fontsinuse.com/uses/14164/massimo-vignelli-s-a-few-basic-typefaces)
 - [Why do pull quotes exist on the web?](https://adactio.com/journal/11102)
 
-## Matters of Size
-- [The Website Obesity Crisis](http://idlewords.com/talks/website_obesity.htm)
-
 ## Content Blocking
 - [Content Blocking Primer](http://meyerweb.com/eric/thoughts/2015/09/19/content-blocking-primer/)
 - [Tab Closed, Didn't Read](http://tabcloseddidntread.com)
@@ -102,6 +99,7 @@ Here you'll find a list of class resources that will help you through various as
 - [Programming Sucks](http://www.stilldrinking.org/programming-sucks)
 - [Everything Is Broken](https://medium.com/message/everything-is-broken-81e5f33a24e1#.kh2kdh9a9)
 - [The Internet with a Human Face](http://idlewords.com/talks/internet_with_a_human_face.htm)
+- [The Website Obesity Crisis](http://idlewords.com/talks/website_obesity.htm)
 
 ## Design Inspiration
 - [Empire Of the Air](http://www.londonreconnections.com/2016/empire-of-the-air-the-imperial-airship-service/)
