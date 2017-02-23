@@ -111,6 +111,8 @@ Here you'll find a list of class resources that will help you through various as
 - [Stuck in Seattle](https://www.bloomberg.com/graphics/2015-bertha/)
 - [SB Nation's World Cup Bracket 2014](http://www.sbnation.com/a/world-cup-bracket-2014)
 - [The Web is Read/Write](http://www.fullcreammilk.co.uk/speaking/readwrite/script.html)
+- [The Ada Initiative](https://adainitiative.org)
+- [The Serengeti Lion](http://ngm.nationalgeographic.com/serengeti-lion/index.html)
 
 ## Video Inspiration 
 - [Jeffrey Zeldman: 20 years of Web Design and Community](https://vimeo.com/104641191)
