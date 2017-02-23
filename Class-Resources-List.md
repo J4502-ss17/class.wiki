@@ -33,6 +33,7 @@ Here you'll find a list of class resources that will help you through various as
 - [Researching Design Systems](http://danielmall.com/articles/researching-design-systems/)
 - [On Writing Less Damn Code](http://www.heydonworks.com/article/on-writing-less-damn-code)
 - [Content Display Patterns](http://danielmall.com/articles/content-display-patterns/)
+- [Design Patterns for Humans](https://github.com/kamranahmedse/design-patterns-for-humans)
 
 ##Git and Github References
 - [Git Tutorials](https://www.atlassian.com/git/tutorials/)
