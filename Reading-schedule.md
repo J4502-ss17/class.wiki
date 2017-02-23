@@ -13,4 +13,4 @@ Krug references [Don't Make Me Think Revisited](http://www.amazon.com/gp/product
 |Feb. 13|Usability|Krug, ch. 2-3, 6, 10; http://www.niemanlab.org/2015/12/usability-overtakes-design/|
 |Feb. 15|Accessibility|https://backchannel.com/all-technology-is-assistive-ac9f7183c8cd#.n1y58be2p, http://alistapart.com/article/reframing-accessibility-for-the-web|
 |Feb. 20|HTML5|http://thehistoryoftheweb.com/brief-history-hypertext/ , https://www.theatlantic.com/technology/archive/2014/05/in-search-of-the-proto-memex/371385/|
-|Feb. 27|Designing for Kindness|https://motherboard.vice.com/en_us/article/code-is-political, http://www.sarawb.com/2015/09/10/everybody-hurts-content-for-kindness/|
+|Feb. 27|Designing for Kindness|https://motherboard.vice.com/en_us/article/code-is-political, https://resilientwebdesign.com/chapter3/ |
