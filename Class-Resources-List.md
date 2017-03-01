@@ -59,6 +59,7 @@ Here you'll find a list of class resources that will help you through various as
 - [Can I still use "px"?](http://vanseodesign.com/css/em-px/)
 - [CSS3 Cheat Sheet](http://websitesetup.org/css3-cheat-sheet/)
 - [Vertical Alignment in CSS](http://zerosixthree.se/vertical-align-anything-with-just-3-lines-of-css/)
+- [Using Viewport Units in CSS](https://www.lullabot.com/articles/unexpected-power-of-viewport-units-in-css#/)
 
 ## Grid References
 - [CSS Grid Builder](http://zurb.com/playground/css-grid-builder)
