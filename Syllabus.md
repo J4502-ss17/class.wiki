@@ -43,8 +43,8 @@ We'll be using Slack to facilitate communication about the class, but important 
 |6|Feb. 22|Mobile Considerations|[Creative Brief](https://github.com/j4502-ss17/class/wiki/Assignment-%237:-Creative-Brief-and-Style-Guide)|
 |7|Feb. 27|Designing for Crisis||
 |7|March 1|Workday for storyboards and mockups|[Storyboards and mockups](https://github.com/j4502-ss17/class/wiki/Assignment-%238:-Storyboards-and-Mockups)|
-|8|March 6|The Resilient Web||
-|8|March 8|TBA||
+|8|March 6|Pagination, responsive embedding||
+|8|March 8|Browser testing||
 |9|March 13|Workday for first drafts||
 |9|March 15|Present First Drafts|[First drafts](https://github.com/j4502-ss17/class/wiki/Assignment-%239:-First-Drafts)|
 |10|March 20|Intro to Flexbox||
