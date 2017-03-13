@@ -60,7 +60,7 @@ We'll be using Slack to facilitate communication about the class, but important 
 |14|April 26|Data, mapping, new tools from Google news|[Data, mapping assignment](https://github.com/j4502-ss17/class/wiki/Assignment-%2315:-Data-and-Mapping)|
 |15|May 1|Final questions and wrapups||
 |15|May 3|Final questions and wrapups||
-|Final|TBA|Final presentations! :heart_eyes_cat: **Attendance at the final is mandatory.**|[Final assignment](https://github.com/j4502-ss17/class/wiki/Final-Project)|
+|Final|May 11|Final presentations! :heart_eyes_cat: **Attendance at the final is mandatory.**|[Final assignment](https://github.com/j4502-ss17/class/wiki/Final-Project)|
 
 ### Milestones and due dates
 
