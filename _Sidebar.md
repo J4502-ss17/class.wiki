@@ -20,8 +20,8 @@
 * [Graduate Component](https://github.com/j4502-ss17/class/wiki/Graduate-component)
 * [Self Evaluation and Group Evaluation](https://github.com/j4502-ss17/class/wiki/Self-evaluation-and-group-evaluation)
 * [Extra Credit Assignment No. 1](https://github.com/j4502-ss17/class/wiki/Extra-credit-assignment-No.-1)
-* [Extra Credit Assignment No. 2] (https://github.com/j4502-ss17/class/wiki/Extra-credit-assignment-No.-2)
-* [Extra Credit Assignment No. 3] (https://github.com/j4502-ss17/class/wiki/Extra-credit-assignment-no.-3)
+* [Extra Credit Assignment No. 2](https://github.com/j4502-ss17/class/wiki/Extra-credit-assignment-No.-2)
+* [Extra Credit Assignment No. 3](https://github.com/j4502-ss17/class/wiki/Extra-credit-assignment-no.-3)
 
 ***
 ### Resources
