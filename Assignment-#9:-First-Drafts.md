@@ -23,6 +23,8 @@ You will need:
 
 * to use only one external stylesheet for your site styles (note: you can use a secondary stylesheet if you're using a pre-made grid system or something similar, we'll go over any exceptions);
 
+* to turn in a one-page design statement about what changed between this draft and other designs; 
+
 * to submit the project in the spirit of accepting thoughtful feedback.
 
 You will *not* need:
