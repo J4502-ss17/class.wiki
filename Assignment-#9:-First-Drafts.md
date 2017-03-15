@@ -35,7 +35,7 @@ You will *not* need:
 
 ### What to turn in
 
-You'll need to build a home page, an index page that includes links to all the content (this can also be the home page), and at least three pages that showcase different types of content or different templates that you're using. If you don't have three types of template in your site, or if you're confused about what any of this means, talk to Elizabeth and Rob to clarify.
+You'll need to build a home page, an index page that includes links to all the content (this can also be the home page), and at least three pages that showcase different types of content or different templates that you're using. If you don't have three types of template in your site, or if you're confused about what any of this means, talk to Rob to clarify.
 
 Push your pages to Github Pages. Whatever you push, you should be ready to present in class. You'll present your designs in whatever section you happen to be in.
 
