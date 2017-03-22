@@ -26,7 +26,7 @@ Your site should have:
 
 * media queries that expand on the work you did in Flexbox (that is, your media queries shouldn't break your Flexbox work)
 
-###Grading:
+### Grading:
 
 All required content there (25 points)
 
