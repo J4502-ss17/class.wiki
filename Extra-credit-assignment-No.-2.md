@@ -54,4 +54,4 @@ Learn how to use Search, maps, Public Data Explorer and live streaming
 
 ## tl;dr:
 
-Extra credit. Go to it, write up a couple paragraphs about what you learned, and send it to us by 5 p.m. Friday, Nov. 4. Worth 20 points, 2% of your grade. 
+Extra credit. Go to it, write up a couple paragraphs about what you learned, and send it to me by 5 p.m. Friday, April 7. Worth 20 points, 2% of your grade. 
