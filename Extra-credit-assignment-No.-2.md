@@ -1,4 +1,8 @@
-Hi all, there's an opportunity for you to earn some extra credit points by attending a Google or Facebook training session during the [Potter conference](https://www.rjionline.org/potter2017) this week in RJI. **You will need to register for the conference in order to attend.** Registration is free for students. Hit the link above to register.
+Hi all, there's an opportunity for you to earn some extra credit points by attending a Google or Facebook training session during the [Potter conference](https://www.rjionline.org/potter2017) this week in RJI. 
+
+**You will need to register for the conference in order to attend.** 
+
+Registration is free for students. Hit the link above to register.
 
 The schedule is below, but here are the basics: 
 
@@ -10,7 +14,7 @@ The schedule is below, but here are the basics:
 
 * Do all that by 5 p.m. Friday, April 7, and you'll earn 20 points. 
 
-**This is one of three extra credit assignments we'll offer this semester.** You can earn credit for two of the three, for 40 points total (4 percent of your semester grade). 
+**This is the second of three extra credit assignments I will offer this semester.** You can earn credit for two of the three, for 40 points total (4 percent of your semester grade). 
 
 ## Thursday, April 6 
 
