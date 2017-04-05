@@ -15,3 +15,4 @@ Krug references [Don't Make Me Think Revisited](http://www.amazon.com/gp/product
 |Feb. 20|HTML5|http://thehistoryoftheweb.com/brief-history-hypertext/ , https://www.theatlantic.com/technology/archive/2014/05/in-search-of-the-proto-memex/371385/|
 |Feb. 27|Designing for Kindness|https://motherboard.vice.com/en_us/article/code-is-political, https://resilientwebdesign.com/chapter3/ |
 |March 20|Flexbox|http://flexboxfroggy.com, https://css-tricks.com/snippets/css/a-guide-to-flexbox/, http://www.zeldman.com/2016/03/17/css-grid-layout-and-flexbox-city/ |
+|April 10|Javascript|https://resilientwebdesign.com/chapter5/, http://superherojs.com, http://eloquentjavascript.net|
