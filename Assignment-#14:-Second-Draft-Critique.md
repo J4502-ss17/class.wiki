@@ -15,7 +15,12 @@ Rob will assign project teams to critique other teams' sites. So, once you have 
 
 Here are the assignments. Remember this is an individual assignment, but we're assigning who critiques who based on teams.
 
-X critiques Y
+Bur Oak critiques Jeff City
+Jeff City critiques MILS 
+MILS critiques Mobility 
+Mobility critiques MUJW 
+MUJW critiques Reporting on Race 
+Reporting on Race critiques Bur Oak (NOTE: Only for Reporting on Race, your deadline will be 5 pm.m Friday, April 28, due to a change in the Bur Oak project deadline.) 
 
 Here are the class project websites:
 
