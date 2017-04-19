@@ -26,6 +26,16 @@ Here are the class project websites:
 
 https://j4502-ss17.github.io/jeffcity/
 
+https://j4502-ss17.github.io/Mobility-Worldwide/mobile_homepage.html
+
+https://j4502-ss17.github.io/BurOakBrewing/home.html
+
+https://j4502-ss17.github.io/reportingonrace/index.html
+
+https://j4502-ss17.github.io/MILS/
+
+https://j4502-ss17.github.io/MUJW/
+
 
 Do:
 
