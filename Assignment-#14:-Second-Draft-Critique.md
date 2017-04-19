@@ -24,7 +24,8 @@ Reporting on Race critiques Bur Oak (NOTE: Only for Reporting on Race, your dead
 
 Here are the class project websites:
 
-TBA
+https://j4502-ss17.github.io/jeffcity/
+
 
 Do:
 
