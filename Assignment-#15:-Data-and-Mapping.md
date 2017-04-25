@@ -18,7 +18,7 @@ Your site should have:
 
 * All content that was there from previous assignments
 
-* An embedded Google map that shows some sort of data (please consider that this is a public site, so consider carefully if you want to include personally identifying data)
+* An embedded Google map that shows some sort of data (please consider that this is a public site, so consider carefully if you want to include personally identifying data) OR a Google photo sphere (360 degree embed). You can embed a photosphere using this tool: http://suddenlink.net/popenoe/tools/embedding-tool.htm
 
 * The map, like the rest of your site, should be responsive
 
