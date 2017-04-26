@@ -1,6 +1,6 @@
 As the semester draws to a close, we ask that you take a few minutes and evaluate your performance in the class group, as well as the performance of others in your class group. We'll take this feedback into account when assigning your grade for the final -- keep in mind that your 250-point final grade is split between a group grade and an individual grade.
 
-###Why do you need these evaluations?
+### Why do you need these evaluations?
 
 As instructors, we have a sense for what's happening in your groups and we have records of your class attendance and participation and the questions you've asked. We can also look through the commit history on Github to get a sense of work you've done. But we also know that not everything you do shows up in Github, and that group work often means one person's pushing changes and the others are still contributing. We also know that some things a member works on might wind up being dead ends and aren't incorporated into the final design. So this is a chance for you to let us know what you did, and what your other group members did.
 
