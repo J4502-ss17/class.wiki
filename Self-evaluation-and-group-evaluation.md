@@ -4,7 +4,7 @@ As the semester draws to a close, we ask that you take a few minutes and evaluat
 
 As instructors, we have a sense for what's happening in your groups and we have records of your class attendance and participation and the questions you've asked. We can also look through the commit history on Github to get a sense of work you've done. But we also know that not everything you do shows up in Github, and that group work often means one person's pushing changes and the others are still contributing. We also know that some things a member works on might wind up being dead ends and aren't incorporated into the final design. So this is a chance for you to let us know what you did, and what your other group members did.
 
-###How do you want us to write feedback for the group?
+### How do you want us to write feedback for the group?
 
 Like so:
 
@@ -26,10 +26,10 @@ Olivia was toxic to the group. She took control of the entire project and never 
 
 If it weren't for Slack, I would have no idea who this person is. He didn't contribute code, design, UX, planning…I'm actually not sure what he did. We'd ask him a question & get a response days later.
 
-###When is this due?
+### When is this due?
 
 By our final time, TBA
 
-###How should we submit it?
+### How should we submit it?
 
 You can send it in a DM to Rob on Slack, or via email to Rob. Please make sure to not send it to the rest of your group, for obvious reasons. 
