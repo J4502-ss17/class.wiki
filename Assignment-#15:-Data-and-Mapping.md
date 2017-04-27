@@ -41,4 +41,4 @@ If you have any questions at all, feel free to ask. :+1:
 
 ### tl;dr:
 
-Add a collapsing menu, push it to GH-Pages, send us a link. Worth 10 points, 1 percent of your semester grade.
+Add a map or photosphere, push it to GH-Pages, send us a link. Worth 10 points, 1 percent of your semester grade.
