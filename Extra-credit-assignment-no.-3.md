@@ -2,11 +2,11 @@ I know that many of you used CodeAcademy for learning code this semester, but we
 
 I'd like for you to describe (and link to, of course) any sites or specific tutorials you found helpful this semester. Write a brief blog post on Medium or, if you don't want it to be public, a [private Gist](https://gist.github.com) on Github about that topic. Please include why you found it useful and what distinguished it from other resources you found on the topic. Send the link to Rob via Slack and receive up to 20 extra credit points. 
 
-##tl;dr:
+## tl;dr:
 
 Extra credit. Write about the prompt above on Medium or in a private Gist; send the link to Rob on Slack. Due by 5 p.m. Friday, May 5. Worth 20 points, 2% of your grade. 
 
-##Notes:
+## Notes:
 
 * Word Docs will not be accepted.
 
