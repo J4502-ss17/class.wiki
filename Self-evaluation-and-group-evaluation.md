@@ -16,7 +16,7 @@ Person was always willing to help explain, did the majority of the coding and wa
 
 **Helpful Harry (8/10)**
 
-Harry wasn't the best at design or coding, but he always made an effort to review things and kept us in communication with Elizabeth & Rob.
+Harry wasn't the best at design or coding, but he always made an effort to review things and kept us in communication with Rob.
 
 **Obnoxious Olivia (5/10)**
 
