@@ -2,7 +2,7 @@
 Graduate students are required to complete an additional assignment for this course. Graduate students will conduct a usability study on the mobile version of their group's site following completion of the second draft of the site. The assignment will recommend improvements to the site, but it is not required that those changes are made. Passing this assignment is required for graduate students to pass the class.
 
 # Due Date
-5 p.m. Thursday, May 11, 2016 (the day before Reading Day)
+5 p.m. Thursday, May 11, 2017 (the day of the final)
 
 # Steps to Take
 This assignment is similar to the usability assignment you completed earlier in the semester. But this time, you will be testing the usability of the mobile version of your group's site. This study should be completed when the second draft of your group's site is complete. You'll use the live web address from GitHub pages.
