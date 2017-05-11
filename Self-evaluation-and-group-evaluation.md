@@ -32,4 +32,6 @@ By our final time, TBA
 
 ### How should we submit it?
 
+**Please save with this naming convention: YourLastname_GroupName.** Otherwise we just get a ton of "eval.pdf" filenames. 
+
 You can send it in a DM to Rob on Slack, or via email to Rob. Please make sure to not send it to the rest of your group, for obvious reasons. 
