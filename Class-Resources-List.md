@@ -1,6 +1,6 @@
 Here you'll find a list of class resources that will help you through various assignments. Check back as this page will be frequently updated.
 
-##Books 
+## Books 
 - [Resilient Web Design](https://resilientwebdesign.com)
 - [How to Code in HTML5 and CSS3](http://howtocodeinhtml.com)
 
@@ -36,7 +36,7 @@ Here you'll find a list of class resources that will help you through various as
 - [Content Display Patterns](http://danielmall.com/articles/content-display-patterns/)
 - [Design Patterns for Humans](https://github.com/kamranahmedse/design-patterns-for-humans)
 
-##Git and Github References
+## Git and Github References
 - [Git Tutorials](https://www.atlassian.com/git/tutorials/)
 - [A Guide to Using Github Pages](http://www.thinkful.com/learn/a-guide-to-using-github-pages/start/)
 - [Github Pages (Official Guide)](https://pages.github.com)
