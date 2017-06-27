@@ -1,0 +1,117 @@
+Here you'll find a list of class resources that will help you through various assignments. Check back as this page will be frequently updated.
+
+## Books 
+- [Resilient Web Design](https://resilientwebdesign.com)
+- [How to Code in HTML5 and CSS3](http://howtocodeinhtml.com)
+
+## Web Philosophy and History
+
+- [A Dao of Web Design](http://alistapart.com/article/dao)
+- [The Slow Web](http://jackcheng.com/the-slow-web)
+- [The Web We Have To Save](https://medium.com/matter/the-web-we-have-to-save-2eb1fe15a426#.qwq77canx)
+- [Continuum](https://adactio.com/journal/6692/)
+- [The Long Web](http://aneventapart.com/news/post/the-long-web-by-jeremy-keith-an-event-apart-video)
+- [What Comes Next is the Future](https://vimeo.com/177267839)
+
+## Designing With Kindness
+- [Inadvertent Algorithmic Cruelty](http://meyerweb.com/eric/thoughts/2014/12/24/inadvertent-algorithmic-cruelty/)
+- [Well, That Escalated Quickly](http://meyerweb.com/eric/thoughts/2014/12/27/well-that-escalated-quickly/)
+- [Content For Kindness](http://www.sarawb.com/2015/09/10/everybody-hurts-content-for-kindness/)
+- [What Would a Human Do?](http://meyerweb.com/eric/thoughts/2017/02/17/preview-video-what-would-a-human-do/)
+- [Vox Media Accessibility Guidelines](http://accessibility.voxmedia.com)
+- [Getting Started with VoiceOver](https://bocoup.com/blog/getting-started-with-voiceover-accessibility)
+
+## Design Philosophy
+
+- [Style Versus Design](https://web.archive.org/web/20110330203746/http://www.adobe.com/designcenter/dialogbox/stylevsdesign/)
+- [Object-Oriented UX](http://alistapart.com/article/object-oriented-ux)
+- [What the Heck Is Inclusive Design?](https://24ways.org/2016/what-the-heck-is-inclusive-design/)
+- [BBC Global Experience Language](http://www.bbc.co.uk/gel)
+- [Content As Medium](http://mattgemmell.com/content-as-medium/)
+- [Web Design: The First 100 Years](http://idlewords.com/talks/web_design_first_100_years.htm)
+- [Discourse in Web Design](http://jasonsantamaria.com/articles/discourse-in-web-design)
+- [How Designers Destroyed the World](https://vimeo.com/68470326)
+- [Researching Design Systems](http://danielmall.com/articles/researching-design-systems/)
+- [On Writing Less Damn Code](http://www.heydonworks.com/article/on-writing-less-damn-code)
+- [Content Display Patterns](http://danielmall.com/articles/content-display-patterns/)
+- [Design Patterns for Humans](https://github.com/kamranahmedse/design-patterns-for-humans)
+
+## Typography
+- [Web Design Is 95% Typography](https://ia.net/know-how/the-web-is-all-about-typography-period)
+- [Butterick's Practical Typography](http://practicaltypography.com)
+- [Thinking With Type](http://www.thinkingwithtype.com)
+- [Professional Web Typography](https://prowebtype.com)
+- [The Equilateral Triangle of a
+Perfect Paragraph](https://betterwebtype.com/triangle)
+- [Type Connection (A Typography Dating Game)](http://www.typeconnection.com/index.php)
+- [Jason Santa Maria at AEA: "On Web Typography"](https://vimeo.com/59237572)
+- [Typograph: Scale and Rhythm](http://lamb.cc/typograph/)
+- [Why San Francisco, part 1 (type primer)](http://martiancraft.com/blog/2015/10/why-san-francisco/)
+- [Fonts In Use](http://fontsinuse.com)
+- [A Visual Lexicon](https://robinrendle.com/essays/a-visual-lexicon/)
+- [A Few Basic Typefaces](http://fontsinuse.com/uses/14164/massimo-vignelli-s-a-few-basic-typefaces)
+- [Why do pull quotes exist on the web?](https://adactio.com/journal/11102)
+
+## Design Inspiration
+- [Empire Of the Air](http://www.londonreconnections.com/2016/empire-of-the-air-the-imperial-airship-service/)
+- [A Single Div](http://a.singlediv.com)
+- [Borderland](http://apps.npr.org/borderland/)
+- [Dogs of NYC](http://project.wnyc.org/dogs-of-nyc/)
+- [Beyond the Breach](http://www.espn.com/espn/feature/story/_/id/13479768/wright-thompson-life-loss-renewal-new-orleans-10-years-hurricane-katrina)
+- [Stuck in Seattle](https://www.bloomberg.com/graphics/2015-bertha/)
+- [SB Nation's World Cup Bracket 2014](http://www.sbnation.com/a/world-cup-bracket-2014)
+- [The Web is Read/Write](http://www.fullcreammilk.co.uk/speaking/readwrite/script.html)
+- [The Ada Initiative](https://adainitiative.org)
+- [The Serengeti Lion](http://ngm.nationalgeographic.com/serengeti-lion/index.html)
+
+## Video Inspiration 
+- [Jeffrey Zeldman: 20 years of Web Design and Community](https://vimeo.com/104641191)
+- [The Future Mundane](https://vimeo.com/139358108)
+- [Webstock ‘13: Mike Monteiro - How Designers Destroyed the World](https://vimeo.com/68470326)
+
+## Google Maps API and tutorial information
+
+- [Using Google Fusion tables to build maps](https://newslab.withgoogle.com/lesson/5227871371001856)
+- [Google Maps documentation guide](https://developers.google.com/maps/documentation/embed/guide#overview)
+- [Google News Lab reporting tools](https://newslab.withgoogle.com/process/report)
+- [Google Street View resources](https://www.google.com/maps/streetview/)
+- [Streetview Embed](http://streetview-embed.appspot.com)
+- [Streetview Embed on Github](https://github.com/Filutkie/streetview-embed)
+
+## Mapping and Visualization
+- [Always Make A Map (But Don't Always Publish It)](https://docs.google.com/presentation/d/1aVccIDZz2prNA1stj4aGZPyC37k8rtjQgoXMGX7LyY8/edit#slide=id.g14d5aa5a22_0_106)
+- [The Data Visualization Catalogue](http://www.datavizcatalogue.com/index.html)
+- [Ann K. Emery's Chart Choosing Tool](http://annkemery.com/essentials/)
+
+## The Creative Process
+- [McDonald's Theory](https://medium.com/@ienjoy/mcdonalds-theory-9216e1c9da7d#.h8pwnp6oc)
+
+## Great Style Guides or Brand Guidelines
+
+- [Yelp](https://www.yelp.com/styleguide)
+- [Heroku](https://www.lightningdesignsystem.com/)
+- [Github](http://primercss.io/colors/)
+- [Apple HIG](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/)
+- [Google Android Guidelines](https://www.google.com/design/spec/material-design/introduction.html)
+- [Dropbox](https://www.dropbox.com/branding)
+- [Twitter](https://about.twitter.com/company/brand-assets)
+
+## Creative Brief Resources:
+- [UI Names](http://uinames.com/)
+- [UI Faces](http://uifaces.com/)
+
+## Storyboard Resources
+- [Prototyping: Fake It Till You Make It (Apple)](https://developer.apple.com/videos/play/design/12/)
+- [Interface Sketch Templates](http://www.interfacesketch.com)
+- [Draw.io sketching website](https://www.draw.io)
+
+## Content Blocking
+- [Content Blocking Primer](http://meyerweb.com/eric/thoughts/2015/09/19/content-blocking-primer/)
+- [Tab Closed, Didn't Read](http://tabcloseddidntread.com)
+- [Helping Users Easily Access Content on Mobile](https://webmasters.googleblog.com/2016/08/helping-users-easily-access-content-on.html)
+
+## Bad Computing
+- [Programming Sucks](http://www.stilldrinking.org/programming-sucks)
+- [Everything Is Broken](https://medium.com/message/everything-is-broken-81e5f33a24e1#.kh2kdh9a9)
+- [The Internet with a Human Face](http://idlewords.com/talks/internet_with_a_human_face.htm)
+- [The Website Obesity Crisis](http://idlewords.com/talks/website_obesity.htm)
