@@ -12,15 +12,24 @@ Here you'll find a list of class resources that will help you through various as
 - [Continuum](https://adactio.com/journal/6692/)
 - [The Long Web](http://aneventapart.com/news/post/the-long-web-by-jeremy-keith-an-event-apart-video)
 - [What Comes Next is the Future](https://vimeo.com/177267839)
+- [What We Get Wrong About Technology](http://timharford.com/2017/08/what-we-get-wrong-about-technology/)
 
 ## Designing With Kindness
 - [Inadvertent Algorithmic Cruelty](http://meyerweb.com/eric/thoughts/2014/12/24/inadvertent-algorithmic-cruelty/)
 - [Well, That Escalated Quickly](http://meyerweb.com/eric/thoughts/2014/12/27/well-that-escalated-quickly/)
 - [Content For Kindness](http://www.sarawb.com/2015/09/10/everybody-hurts-content-for-kindness/)
 - [What Would a Human Do?](http://meyerweb.com/eric/thoughts/2017/02/17/preview-video-what-would-a-human-do/)
+- [Instagram uses 'I will rape you' post as Facebook ad in latest algorithm mishap](https://www.theguardian.com/technology/2017/sep/21/instagram-death-threat-facebook-olivia-solon)
+
+## Accessibility
+
+- [Inclusive Design (Microsoft)](https://www.microsoft.com/en-us/design/inclusive)
 - [Vox Media Accessibility Guidelines](http://accessibility.voxmedia.com)
 - [Getting Started with VoiceOver](https://bocoup.com/blog/getting-started-with-voiceover-accessibility)
 - [Empathy Prompts](https://empathyprompts.net/)
+- [Designing for Accessibility (SOFLUX)](https://www.slideshare.net/donahuephoto/designing-for-accessibility-soflux)
+- [Accessibility is Not Enough](https://www.nngroup.com/articles/accessibility-is-not-enough/)
+- [All technology is assistive](https://backchannel.com/all-technology-is-assistive-ac9f7183c8cd#.s5y72qvbg)
 
 ## Design Philosophy
 
@@ -61,14 +70,18 @@ Here you'll find a list of class resources that will help you through various as
 - [CSS3 Cheat Sheet](http://websitesetup.org/css3-cheat-sheet/)
 - [Vertical Alignment in CSS](http://zerosixthree.se/vertical-align-anything-with-just-3-lines-of-css/)
 - [Using Viewport Units in CSS](https://www.lullabot.com/articles/unexpected-power-of-viewport-units-in-css#/)
+- [Positioning](https://www.w3schools.com/cssref/pr_class_position.asp)
+- [Backgrounds](https://www.w3schools.com/css/css_background.asp)
+- [Transparent Backgrounds](https://css-tricks.com/snippets/css/transparent-background-images/)
 
-## Grid References
+## Grid (Background) References
 - [CSS Grid Builder](http://zurb.com/playground/css-grid-builder)
 - [Grid Calculator](http://gridcalculator.dk/)
 - [The Infinite Grid](http://alistapart.com/article/the-infinite-grid)
 
 ## Image References
 - [Responsive Image Breakpoints Generator](http://www.responsivebreakpoints.com)
+- [Awesome, Free, Customizable SVG Icons](https://undraw.co)
 
 ## Flexbox
 - [Learn Layout: Flexbox](http://learnlayout.com/flexbox.html)
@@ -77,6 +90,21 @@ Here you'll find a list of class resources that will help you through various as
 - [A Visual Guide to CSS3 Flexbox Properties](https://scotch.io/tutorials/a-visual-guide-to-css3-flexbox-properties)
 - [Dive Into Flexbox](https://bocoup.com/weblog/dive-into-flexbox)
 - [CSS Writing Mode (Vertical type) explainer](https://ishadeed.com/article/css-writing-mode/)
+
+## Grid (CSS Specification) 
+- [Grid By Example](https://gridbyexample.com/learn/)
+- [Adding Grid to an existing design](https://alistapart.com/article/practical-grid)
+- [CSS Grid Garden](http://cssgridgarden.com)
+- [Here's a Super Quick Way to Try out CSS Grid](http://jensimmons.com/post/aug-15-2017/heres-super-quick-way-try-out-css-grid)
+- [CSS Grid Gotchas and Stumbling Blocks](https://www.smashingmagazine.com/2017/09/css-grid-gotchas-stumbling-blocks/)
+- [This website now uses Grid layout](https://hiddedevries.nl/en/blog/2017-07-11-this-website-now-uses-grid-layout)
+- [CSS Grid Layout & Flexbox City (big link dump from Zeldman)](http://www.zeldman.com/2016/03/17/css-grid-layout-and-flexbox-city/)
+- [Flexbox and Grids, your layout’s best friends](https://aerolab.co/blog/flexbox-grids/)
+
+## JavaScript 
+- [PlainJS](https://plainjs.com)
+- [Robust JavaScript](https://molily.de/robust-javascript/)
+- [Eloquent JavaScript](http://eloquentjavascript.net)
 
 ## Typography
 - [Web Design Is 95% Typography](https://ia.net/know-how/the-web-is-all-about-typography-period)
@@ -93,6 +121,10 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 - [A Visual Lexicon](https://robinrendle.com/essays/a-visual-lexicon/)
 - [A Few Basic Typefaces](http://fontsinuse.com/uses/14164/massimo-vignelli-s-a-few-basic-typefaces)
 - [Why do pull quotes exist on the web?](https://adactio.com/journal/11102)
+- [Web Safe Fonts from W3](https://www.w3schools.com/cssref/css_websafe_fonts.asp)
+
+## Browser Testing 
+- [Can I Use _____?](https://caniuse.com/#)
 
 ## Content Blocking
 - [Content Blocking Primer](http://meyerweb.com/eric/thoughts/2015/09/19/content-blocking-primer/)
@@ -105,7 +137,16 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 - [The Internet with a Human Face](http://idlewords.com/talks/internet_with_a_human_face.htm)
 - [The Website Obesity Crisis](http://idlewords.com/talks/website_obesity.htm)
 
+## Journalism Games 
+- [ReBuilding Haiti](http://apps.rue89.com/haiti/en/)
+- [Pirate Fishing](https://interactive.aljazeera.com/aje/2014/piratefishingdoc/)
+- [Pirate Fishing Story](http://www.aljazeera.com/programmes/peopleandpower/2012/01/201212554311540797.html)
+
 ## Design Inspiration
+- [A field guide to the musical leitmotifs of Star Wars](https://www.newyorker.com/culture/culture-desk/a-field-guide-to-the-musical-leitmotifs-of-star-wars)
+- [Data Ghosts](https://apps.sciencefriday.com/data/ghosts.html)
+- [WaPo on solar eclipses](https://www.washingtonpost.com/graphics/national/eclipse/?tid=sm_tw&utm_term=.67e36f665299)
+- [Summers Are Getting Hotter](https://www.nytimes.com/interactive/2017/07/28/climate/more-frequent-extreme-summer-heat.html)
 - [A Single Div](http://a.singlediv.com)
 - [Borderland](http://apps.npr.org/borderland/)
 - [Dogs of NYC](http://project.wnyc.org/dogs-of-nyc/)
@@ -133,17 +174,21 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 - [Google Street View resources](https://www.google.com/maps/streetview/)
 - [Streetview Embed](http://streetview-embed.appspot.com)
 - [Streetview Embed on Github](https://github.com/Filutkie/streetview-embed)
+- [Embedding VR view from Google](https://developers.google.com/vr/concepts/vrview)
 
 ## Mapping and Visualization
 - [Always Make A Map (But Don't Always Publish It)](https://docs.google.com/presentation/d/1aVccIDZz2prNA1stj4aGZPyC37k8rtjQgoXMGX7LyY8/edit#slide=id.g14d5aa5a22_0_106)
 - [The Data Visualization Catalogue](http://www.datavizcatalogue.com/index.html)
 - [Ann K. Emery's Chart Choosing Tool](http://annkemery.com/essentials/)
 
-## The Creative Process
-- [McDonald's Theory](https://medium.com/@ienjoy/mcdonalds-theory-9216e1c9da7d#.h8pwnp6oc)
+## Embedding Youtube and Twitter 
+
+- [Fluid Width Video](https://css-tricks.com/NetMag/FluidWidthVideo/Article-FluidWidthVideo.php)
+- [Twitter Publish](https://publish.twitter.com/#)
 
 ## Great Style Guides or Brand Guidelines
 
+- [BBC GEL](http://www.bbc.co.uk/gel)
 - [Yelp](https://www.yelp.com/styleguide)
 - [Heroku](https://www.lightningdesignsystem.com/)
 - [Github](http://primercss.io/colors/)
@@ -160,6 +205,7 @@ Perfect Paragraph](https://betterwebtype.com/triangle)
 - [Prototyping: Fake It Till You Make It (Apple)](https://developer.apple.com/videos/play/design/12/)
 - [Interface Sketch Templates](http://www.interfacesketch.com)
 - [Draw.io sketching website](https://www.draw.io)
+- [Sneakpeekit (printable grids for drawing)](http://sneakpeekit.com)
 
 ## One-Liners
 
